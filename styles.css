@@ -612,8 +612,11 @@ textarea {
 }
 
 .spot-meta {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .spot-hook {
@@ -1311,7 +1314,7 @@ textarea#desk-message-output {
 
 .route-stop {
   display: grid;
-  grid-template-columns: 78px 1fr auto;
+  grid-template-columns: 112px 1fr auto;
   gap: 12px;
   align-items: start;
   padding: 14px;
@@ -1322,13 +1325,23 @@ textarea#desk-message-output {
 
 .stop-slot {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 600;
   color: var(--accent-vermilion);
   background: var(--accent-vermilion-soft);
   padding: 5px 8px;
   border-radius: 6px;
   text-align: center;
+  white-space: nowrap;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
 }
 
 .stop-info h4 {

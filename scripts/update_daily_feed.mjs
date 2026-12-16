@@ -114,7 +114,7 @@ const FOOD_RELEVANCE_REGEX =
   /餐廳|美食|飲食|食評|過江龍|拉麵|烏冬|壽司|火鍋|打邊爐|燒肉|串燒|薄餅|咖啡|甜品|烘焙|蛋撻|酒吧|米芝蓮|自助餐|放題|訂位|必食|排隊|粵菜|點心|泰菜|班戟|茶記|冰室|\b(restaurant|restaurants|dining|foodie|eatery|cafe|café|chef|michelin|sushi|ramen|udon|hotpot|bakery|pastry|brunch|menu|cocktail|bistro|noodle|noodles|pizza|tapas|omakase|dim sum|bar|bars|wine|whisky|tea|coffee|dessert|flagship|k11|soho|michelin-starred)\b/i;
 
 const NOISE_EXCLUSION_REGEX =
-  /\b(ukraine|russia|pow|pows|customs officer|shot dead|tariff|tariffs|missile|election|parliament|lawsuit|arrested|murder|homicide)\b/i;
+  /招聘|人才博覽|求職|樓盤|地產|股市|期貨|加密貨幣|\b(ukraine|russia|pow|pows|customs officer|shot dead|tariff|tariffs|missile|election|parliament|lawsuit|arrested|murder|homicide|talent expo)\b/i;
 
 function decodeHtmlEntities(str = '') {
   return str
@@ -124,11 +124,8 @@ function decodeHtmlEntities(str = '') {
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
-    .replace(/&#39;|&apos;|&#x27;/g, "'")
-    .replace(/&#8217;|&rsquo;/g, '’')
-    .replace(/&#8216;|&lsquo;/g, '‘')
-    .replace(/&#8220;|&ldquo;/g, '“')
-    .replace(/&#8221;|&rdquo;/g, '”')
+    .replace(/&#39;|&apos;|&#x27;|&#8217;|&rsquo;|&#8216;|&lsquo;|’|‘/g, "'")
+    .replace(/&#8220;|&ldquo;|&#8221;|&rdquo;/g, '"')
     .replace(/&#8211;|&ndash;/g, '–')
     .replace(/&#8212;|&mdash;/g, '—')
     .replace(/&nbsp;|&#160;/g, ' ')
@@ -138,6 +135,18 @@ function decodeHtmlEntities(str = '') {
     })
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function cleanPublisherName(raw = '') {
+  const s = raw.trim();
+  if (/^https?:\/\//i.test(s)) {
+    try {
+      return new URL(s).hostname.replace(/^www\./, '');
+    } catch {
+      return s;
+    }
+  }
+  return s;
 }
 
 function extractTag(block, tagName) {
@@ -168,10 +177,7 @@ function parseRssXml(xml, feedMeta) {
     } else if (sourceTag && title.endsWith(` - ${sourceTag}`)) {
       title = title.slice(0, -(sourceTag.length + 3)).trim();
     }
-
-    if (feedMeta.id === 'scmp-food' && !/\/lifestyle\/food-drink\//i.test(link)) {
-      continue;
-    }
+    publisher = cleanPublisherName(publisher);
 
     const combinedText = `${title} ${description}`;
     if (NOISE_EXCLUSION_REGEX.test(combinedText)) continue;
@@ -214,14 +220,15 @@ function parseRssXml(xml, feedMeta) {
   return items;
 }
 
-async function fetchFeed(feedMeta) {
+async function fetchFeed(feedMeta, attempt = 1) {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 12000);
+  const timer = setTimeout(() => controller.abort(), 14000);
   try {
     const res = await fetch(feedMeta.url, {
       headers: {
-        'User-Agent': 'Mozilla/5.0 (compatible; HKFoodieHubBot/1.0; +https://github.com/ccsingwork-crypto/hk-foodie-hub)',
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
         Accept: 'application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
+        'Accept-Language': 'zh-HK,zh;q=0.9,en;q=0.8',
       },
       signal: controller.signal,
     });
@@ -232,6 +239,10 @@ async function fetchFeed(feedMeta) {
     const items = parseRssXml(xml, feedMeta);
     return { ok: true, count: items.length, items, error: null };
   } catch (err) {
+    if (attempt < 2) {
+      await new Promise((r) => setTimeout(r, 1200));
+      return fetchFeed(feedMeta, attempt + 1);
+    }
     return { ok: false, count: 0, items: [], error: err.message || String(err) };
   } finally {
     clearTimeout(timer);
