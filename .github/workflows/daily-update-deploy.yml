@@ -1,0 +1,77 @@
+name: Daily HK Foodie Update & Deploy Pages
+
+on:
+  schedule:
+    # Runs every day at 00:00 UTC (08:00 HKT)
+    - cron: '0 0 * * *'
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-and-feed
+  cancel-in-progress: false
+
+jobs:
+  update-and-build:
+    name: Update Daily HK Dining Feed & Build Site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest HK dining RSS feeds & update daily_feed.json
+        run: node scripts/update_daily_feed.mjs
+
+      - name: Commit updated daily_feed.json if changed
+        run: |
+          if ! git diff --quiet data/daily_feed.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/daily_feed.json
+            HKT_DATE=$(TZ="Asia/Hong_Kong" date "+%Y-%m-%d %H:%M HKT")
+            git commit -m "chore(feed): daily auto-update HK dining feed (${HKT_DATE})"
+            git push origin HEAD:main
+          else
+            echo "No changes to data/daily_feed.json"
+          fi
+
+      - name: Assemble static site bundle
+        run: |
+          rm -rf _site
+          mkdir -p _site/data
+          cp index.html styles.css app.js .nojekyll _site/
+          cp data/restaurants.json data/daily_feed.json _site/data/
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: update-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

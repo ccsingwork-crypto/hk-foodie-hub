@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HK Foodie Hub｜香港人氣搵食＆Book位控制台（每日自動更新）</title>
+  <meta
+    name="description"
+    content="每日自動更新嘅香港人氣餐廳、日本過江龍、話題新店、排隊名店攻略、一鍵訂座連結、WhatsApp訂位訊息產生器及港鐵覓食路線控制台。"
+  />
+  <meta property="og:title" content="HK Foodie Hub｜香港人氣搵食＆Book位控制台" />
+  <meta
+    property="og:description"
+    content="每日 08:00 HKT 自動同步全港飲食速報，整合 inline／SevenRooms／OpenRice 訂位連結、搶位倒數及港鐵搵食路線。"
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C83E2B'/%3E%3Crect x='6' y='6' width='52' height='52' rx='10' fill='none' stroke='%23FAF7F2' stroke-width='2.5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='30' font-family='serif' font-weight='700' fill='%23FAF7F2'%3E%E9%A3%9F%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="#discover" class="brand-logo" id="brand-home-link">
+          <span class="brand-chop" aria-hidden="true">食</span>
+          <span class="brand-text">
+            <strong>HK Foodie Hub</strong>
+            <small>香港人氣搵食＆Book位控制台</small>
+          </span>
+        </a>
+      </div>
+
+      <div class="header-meta">
+        <div class="status-chip" title="香港標準時間 (UTC+8)">
+          <span class="status-label">HKT</span>
+          <span class="mono" id="live-hkt-clock">--:--:--</span>
+        </div>
+        <div class="status-chip status-sync" id="last-updated-chip" title="每日由 GitHub Actions 自動更新">
+          <span class="sync-indicator" aria-hidden="true"></span>
+          <span id="last-updated-text">同步中...</span>
+        </div>
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle-btn"
+          aria-label="切換深淺色主題"
+          title="切換深淺色主題"
+        >
+          <span id="theme-icon">☾</span>
+        </button>
+        <a
+          href="https://github.com/ccsingwork-crypto/hk-foodie-hub"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-btn"
+          title="查看 GitHub 倉庫與每日自動更新紀錄"
+          aria-label="GitHub 倉庫"
+        >
+          GH
+        </a>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="主要導覽">
+      <div class="container nav-inner" role="tablist">
+        <button
+          type="button"
+          class="nav-tab is-active"
+          role="tab"
+          aria-selected="true"
+          data-tab="discover"
+          id="tab-discover"
+        >
+          人氣搵食榜
+          <span class="tab-count" id="nav-count-restaurants">0</span>
+        </button>
+        <button
+          type="button"
+          class="nav-tab"
+          role="tab"
+          aria-selected="false"
+          data-tab="booking"
+          id="tab-booking"
+        >
+          Book位控制台
+          <span class="tab-count" id="nav-count-bookings">0</span>
+        </button>
+        <button
+          type="button"
+          class="nav-tab"
+          role="tab"
+          aria-selected="false"
+          data-tab="route"
+          id="tab-route"
+        >
+          覓食路線策劃
+          <span class="tab-count" id="nav-count-route">0</span>
+        </button>
+        <button
+          type="button"
+          class="nav-tab"
+          role="tab"
+          aria-selected="false"
+          data-tab="buzz"
+          id="tab-buzz"
+        >
+          每日飲食速報
+          <span class="tab-count" id="nav-count-buzz">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <!-- TAB 1: DISCOVER & FILTER -->
+    <section id="panel-discover" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-discover">
+      <div class="editorial-hero">
+        <div class="hero-copy">
+          <div class="hero-date mono" id="hero-date-label">香港搵食日報 · 載入中...</div>
+          <h1>今日香港食咩好？一頁篩勻人氣新店同 Book 位攻略</h1>
+          <p class="hero-lead">
+            每日香港時間 <strong>08:00</strong> 由 GitHub Actions 自動抓取全港飲食媒體最新情報，結合實測訂座平台連結、訂金取消提醒同港鐵步行攻略，搵食訂枱唔使再逐間搵。
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="random-pick-btn">
+              幫我隨機抽一間
+            </button>
+            <button type="button" class="btn btn-secondary" id="jump-booking-desk-btn">
+              打開 WhatsApp 訂座助手
+            </button>
+            <button type="button" class="btn btn-ghost" id="jump-live-buzz-btn">
+              睇今日 <span id="hero-buzz-count">0</span> 則飲食速報 →
+            </button>
+          </div>
+        </div>
+
+        <aside class="radar-card" aria-label="今晚搶位倒數雷達">
+          <div class="radar-header">
+            <span class="radar-kicker">MIDNIGHT DROP RADAR</span>
+            <span class="radar-tag">每晚 00:00 HKT</span>
+          </div>
+          <div class="radar-countdown-wrap">
+            <span class="radar-sub">距離今晚午夜搶位仲有</span>
+            <div class="radar-clock mono" id="midnight-countdown">--:--:--</div>
+          </div>
+          <div class="radar-list" id="hero-radar-list">
+            <!-- Populated by JS -->
+          </div>
+        </aside>
+      </div>
+
+      <!-- Daily Spotlight Strip -->
+      <section class="spotlight-section" aria-label="今日搵食焦點">
+        <div class="section-head">
+          <div>
+            <h2>今日搵食焦點</h2>
+            <p class="section-sub">按每日媒體熱度與地區平衡自動輪換精選</p>
+          </div>
+          <span class="mono subtle-meta" id="spotlight-date-tag">--</span>
+        </div>
+        <div class="spotlight-grid" id="spotlight-grid">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- Filter Console -->
+      <section class="filter-panel" aria-label="餐廳篩選條件">
+        <div class="filter-row-top">
+          <div class="search-box">
+            <label for="search-input" class="sr-only">搜尋餐廳、菜式或港鐵站</label>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="搜尋餐廳名、必食菜式、港鐵站（如：銅鑼灣、烏冬、inline、薄餅）..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="region-segmented" role="group" aria-label="地區篩選" id="region-filters">
+            <button type="button" class="seg-btn is-active" data-region="all">全港</button>
+            <button type="button" class="seg-btn" data-region="港島">港島</button>
+            <button type="button" class="seg-btn" data-region="九龍">九龍</button>
+            <button type="button" class="seg-btn" data-region="新界">新界</button>
+          </div>
+        </div>
+
+        <div class="filter-row-chips" id="category-filters" role="group" aria-label="分類篩選">
+          <button type="button" class="chip-btn is-active" data-category="all">全部類別</button>
+          <button type="button" class="chip-btn" data-category="日本過江龍">日本過江龍</button>
+          <button type="button" class="chip-btn" data-category="話題新店">話題新店</button>
+          <button type="button" class="chip-btn" data-category="米芝蓮・亞洲50最佳">米芝蓮・亞洲50最佳</button>
+          <button type="button" class="chip-btn" data-category="排隊名店">排隊名店</button>
+          <button type="button" class="chip-btn" data-category="聚餐約會">聚餐約會</button>
+          <button type="button" class="chip-btn" data-category="火鍋燒肉">火鍋燒肉</button>
+          <button type="button" class="chip-btn" data-category="甜品烘焙">甜品烘焙</button>
+        </div>
+
+        <div class="filter-row-controls">
+          <div class="control-group">
+            <label for="budget-select">人均預算</label>
+            <select id="budget-select">
+              <option value="all">不限預算</option>
+              <option value="$200以下">$200 以下（抵食）</option>
+              <option value="$200-$500">$200 – $500（聚餐）</option>
+              <option value="$500-$1000">$500 – $1,000（約會）</option>
+              <option value="$1000+">$1,000+（星級慶祝）</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label for="booking-mode-select">訂位方式</label>
+            <select id="booking-mode-select">
+              <option value="all">全部方式</option>
+              <option value="online">網上即時 Book / WhatsApp</option>
+              <option value="advance">需預早搶位 / 候補</option>
+              <option value="walkin">Walk-in / 現場攞籌</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label for="sort-select">排序方式</label>
+            <select id="sort-select">
+              <option value="buzz">今日綜合熱度</option>
+              <option value="mentions">今日媒體熱議</option>
+              <option value="newest">2026 最新開業優先</option>
+              <option value="budget-asc">人均預算：低至高</option>
+              <option value="budget-desc">人均預算：高至低</option>
+            </select>
+          </div>
+
+          <label class="toggle-check" for="no-deposit-only">
+            <input type="checkbox" id="no-deposit-only" />
+            <span>只顯示免訂金餐廳</span>
+          </label>
+
+          <button type="button" class="btn btn-ghost btn-sm" id="reset-filters-btn">重置篩選</button>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <p id="results-summary">載入緊全港人氣餐廳名單...</p>
+        <div class="legend-inline">
+          <span class="legend-item"><i class="dot dot-online"></i>網上/WhatsApp訂位</span>
+          <span class="legend-item"><i class="dot dot-advance"></i>需預早搶位</span>
+          <span class="legend-item"><i class="dot dot-walkin"></i>Walk-in 排隊</span>
+        </div>
+      </div>
+
+      <div class="restaurant-grid" id="restaurant-grid">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="empty-state hidden" id="empty-restaurants">
+        <h3>搵唔到完全符合條件嘅餐廳</h3>
+        <p>試下放寬地區或預算篩選，或者一鍵重置睇返全港 22 間人氣推介。</p>
+        <button type="button" class="btn btn-primary" id="empty-reset-btn">顯示全部餐廳</button>
+      </div>
+    </section>
+
+    <!-- TAB 2: BOOKING DESK -->
+    <section id="panel-booking" class="tab-panel" role="tabpanel" aria-labelledby="tab-booking" hidden>
+      <div class="section-head">
+        <div>
+          <h2>Book 位控制台＆訂座訊息產生器</h2>
+          <p class="section-sub">設定一次常用訂位資料（只儲存於你的瀏覽器本機），一鍵生成廣東話／英文訂位訊息、跳轉訂座平台並追蹤確認狀態</p>
+        </div>
+      </div>
+
+      <div class="booking-layout">
+        <!-- Left: Generator & Prefs -->
+        <div class="card-surface booking-composer">
+          <h3>快速準備訂座資料</h3>
+          <form id="booking-desk-form" class="form-grid">
+            <div class="field field-full">
+              <label for="desk-restaurant-select">選擇餐廳</label>
+              <select id="desk-restaurant-select"></select>
+            </div>
+
+            <div class="field">
+              <label for="desk-date">用餐日期</label>
+              <input type="date" id="desk-date" required />
+            </div>
+
+            <div class="field">
+              <label for="desk-time">用餐時間</label>
+              <select id="desk-time">
+                <option value="12:00">12:00（午市第一輪）</option>
+                <option value="12:30">12:30（午市）</option>
+                <option value="13:30">13:30（午市第二輪）</option>
+                <option value="18:00">18:00（晚市早場）</option>
+                <option value="18:30">18:30（晚市）</option>
+                <option value="19:00" selected>19:00（晚市黃金時段）</option>
+                <option value="19:30">19:30（晚市黃金時段）</option>
+                <option value="20:00">20:00（晚市）</option>
+                <option value="20:30">20:30（晚市第二輪）</option>
+                <option value="21:30">21:30（宵夜）</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="desk-guests">人數</label>
+              <select id="desk-guests">
+                <option value="1">1 位</option>
+                <option value="2" selected>2 位</option>
+                <option value="3">3 位</option>
+                <option value="4">4 位</option>
+                <option value="5">5 位</option>
+                <option value="6">6 位</option>
+                <option value="8">8 位</option>
+                <option value="10">10 位</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="desk-name">訂位稱呼（會記住於本機）</label>
+              <input type="text" id="desk-name" placeholder="例如：陳先生 / Alex" />
+            </div>
+
+            <div class="field">
+              <label for="desk-phone">聯絡電話（選填）</label>
+              <input type="tel" id="desk-phone" placeholder="例如：9XXX XXXX" />
+            </div>
+
+            <div class="field">
+              <label for="desk-occasion">場合／座位偏好</label>
+              <select id="desk-occasion">
+                <option value="一般用餐">一般用餐</option>
+                <option value="生日慶祝（希望安排寫字甜品／安靜位）">生日慶祝</option>
+                <option value="拍拖約會（希望安排窗邊／卡位）">拍拖約會（窗邊／卡位）</option>
+                <option value="朋友聚餐（希望安排闊落座位）">朋友聚餐</option>
+                <option value="商務飯局（希望安靜座位）">商務飯局</option>
+              </select>
+            </div>
+
+            <div class="field field-full">
+              <label for="desk-notes">特別要求／忌口（選填）</label>
+              <input type="text" id="desk-notes" placeholder="例如：不吃生冷／花生敏感／需 BB 櫈" />
+            </div>
+          </form>
+
+          <div class="policy-box" id="desk-policy-box">
+            <!-- Selected restaurant policy & platform details -->
+          </div>
+
+          <div class="message-preview-head">
+            <span class="label-strong">自動生成訂座訊息（WhatsApp / 電郵 / 備註適用）</span>
+            <div class="lang-switch" role="group" aria-label="訊息語言">
+              <button type="button" class="mini-btn is-active" data-msg-lang="zh" id="msg-lang-zh">香港廣東話</button>
+              <button type="button" class="mini-btn" data-msg-lang="en" id="msg-lang-en">English</button>
+            </div>
+          </div>
+          <textarea id="desk-message-output" rows="5" readonly></textarea>
+
+          <div class="composer-actions">
+            <button type="button" class="btn btn-primary" id="copy-booking-msg-btn">一鍵複製訊息</button>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-jade" id="open-platform-link-btn">前往訂座平台 ↗</a>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary hidden" id="open-whatsapp-btn">直接開 WhatsApp</a>
+            <button type="button" class="btn btn-ghost" id="save-to-tracker-btn">＋ 記低到訂位清單</button>
+          </div>
+        </div>
+
+        <!-- Right: Tracker & Midnight Release Calendar -->
+        <div class="booking-side-stack">
+          <div class="card-surface">
+            <div class="card-head-inline">
+              <h3>我的訂位清單（本機儲存）</h3>
+              <button type="button" class="btn btn-ghost btn-sm" id="clear-bookings-btn">清空已完成</button>
+            </div>
+            <div id="my-bookings-list" class="bookings-list">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <div class="card-surface">
+            <div class="card-head-inline">
+              <h3>神級搶位時間表（今日計算）</h3>
+              <span class="mono subtle-meta">自動計算目標日期</span>
+            </div>
+            <p class="small-note">點擊「加搶位提醒」即可下載行事曆 `.ics`，開搶前 5 分鐘提你登入。</p>
+            <div id="release-radar-full" class="release-list">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ROUTE PLANNER -->
+    <section id="panel-route" class="tab-panel" role="tabpanel" aria-labelledby="tab-route" hidden>
+      <div class="section-head">
+        <div>
+          <h2>港鐵半日／一日覓食路線策劃</h2>
+          <p class="section-sub">喺「人氣搵食榜」按「＋ 行程」自組路線，或者一鍵載入 2026 精選港鐵覓食 Preset，直接複製傳畀朋友</p>
+        </div>
+      </div>
+
+      <div class="presets-bar">
+        <span class="label-strong">一鍵載入精選路線：</span>
+        <button type="button" class="preset-btn" data-preset="central-foodie">中上環話題新店＋烘焙半日遊</button>
+        <button type="button" class="preset-btn" data-preset="cwb-japan">銅鑼灣日本過江龍暴食線</button>
+        <button type="button" class="preset-btn" data-preset="tst-harbour">尖沙咀維港約會＋宵夜攻略</button>
+      </div>
+
+      <div class="route-layout">
+        <div class="card-surface">
+          <div class="card-head-inline">
+            <h3>我的覓食時間表</h3>
+            <div class="inline-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="copy-route-btn">複製路線傳畀朋友</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="clear-route-btn">清空行程</button>
+            </div>
+          </div>
+
+          <div class="route-stats" id="route-stats">
+            <!-- Stop count, estimated budget, regions -->
+          </div>
+
+          <div id="route-timeline" class="route-timeline">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <aside class="card-surface">
+          <h3>快速加站（點擊加入行程）</h3>
+          <p class="small-note">按地區快速配搭正餐、甜品、小酌或宵夜，系統會自動顯示港鐵站及步行分鐘。</p>
+          <div id="route-quick-add" class="quick-add-list">
+            <!-- Populated by JS -->
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 4: DAILY AUTO-UPDATED LIVE BUZZ -->
+    <section id="panel-buzz" class="tab-panel" role="tabpanel" aria-labelledby="tab-buzz" hidden>
+      <div class="section-head">
+        <div>
+          <h2>每日自動更新・香港飲食速報</h2>
+          <p class="section-sub">由 GitHub Actions 每日 08:00 HKT 自動從 6 大香港及國際美食情報源抓取、去重並自動標註地區與主題</p>
+        </div>
+        <a
+          href="https://github.com/ccsingwork-crypto/hk-foodie-hub/actions/workflows/daily-update-deploy.yml"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary btn-sm"
+        >
+          查看每日自動更新紀錄 ↗
+        </a>
+      </div>
+
+      <div class="telemetry-strip" id="source-telemetry">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="buzz-filters">
+        <div class="filter-row-chips" id="buzz-topic-filters">
+          <button type="button" class="chip-btn is-active" data-topic="all">全部主題</button>
+          <button type="button" class="chip-btn" data-topic="過江龍">過江龍</button>
+          <button type="button" class="chip-btn" data-topic="話題新店">話題新店</button>
+          <button type="button" class="chip-btn" data-topic="排隊人氣">排隊人氣</button>
+          <button type="button" class="chip-btn" data-topic="米芝蓮・獎項">米芝蓮・獎項</button>
+          <button type="button" class="chip-btn" data-topic="甜品・酒吧">甜品・酒吧</button>
+          <button type="button" class="chip-btn" data-topic="優惠・放題">優惠・放題</button>
+        </div>
+        <div class="search-box buzz-search">
+          <label for="buzz-search-input" class="sr-only">搜尋速報關鍵字</label>
+          <input type="search" id="buzz-search-input" placeholder="篩選速報關鍵字或地區（如：中環、拉麵、米芝蓮）..." />
+        </div>
+      </div>
+
+      <div class="buzz-grid" id="buzz-grid">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+  </main>
+
+  <!-- RANDOM PICK MODAL -->
+  <div class="modal-backdrop hidden" id="random-modal" role="dialog" aria-modal="true" aria-labelledby="random-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <span class="radar-kicker">TODAY'S PICK</span>
+        <button type="button" class="icon-btn" id="close-random-modal" aria-label="關閉視窗">✕</button>
+      </div>
+      <h3 id="random-modal-title">今日就去食呢間！</h3>
+      <div id="random-modal-body"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" id="reroll-random-btn">再抽過</button>
+        <button type="button" class="btn btn-primary" id="random-open-booking-btn">即刻去 Book 位</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>HK Foodie Hub</strong> · 香港人氣搵食＆Book位控制台
+        <p class="footer-note">
+          所有訂座連結均直達餐廳官方或公開訂座平台（inline / SevenRooms / OpenRice / Eatigo / WhatsApp）。餐廳營業時間、訂金與取消條款請以官方訂座頁面為準。
+        </p>
+      </div>
+      <div class="footer-links mono">
+        <span id="footer-sync-meta">每日 08:00 HKT 自動更新</span>
+        <a href="https://github.com/ccsingwork-crypto/hk-foodie-hub" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

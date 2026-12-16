@@ -1,0 +1,1062 @@
+{
+  "schemaVersion": 1,
+  "updatedAtUtc": "2026-12-16T23:48:40.342Z",
+  "updatedAtHkt": "2026-12-17 07:48 HKT",
+  "runDateHkt": "2026-12-17",
+  "hktDateLabel": "2026年12月17日 星期四",
+  "stats": {
+    "totalRestaurants": 22,
+    "totalArticles": 48,
+    "sourcesHealthy": 6,
+    "sourcesTotal": 6,
+    "topicCounts": {
+      "甜品・酒吧": 15,
+      "米芝蓮・獎項": 8,
+      "排隊人氣": 10,
+      "話題新店": 12,
+      "飲食情報": 10,
+      "過江龍": 16,
+      "優惠・放題": 2
+    }
+  },
+  "sourceStats": [
+    {
+      "id": "gnews-hk-new",
+      "name": "Google News HK · 新餐廳＆過江龍",
+      "ok": true,
+      "count": 14,
+      "error": null
+    },
+    {
+      "id": "gnews-hk-hot",
+      "name": "Google News HK · 人氣餐廳＆訂位",
+      "ok": true,
+      "count": 12,
+      "error": null
+    },
+    {
+      "id": "gnews-hk-en",
+      "name": "Google News HK · Dining (EN)",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "sassy-hk",
+      "name": "Sassy Hong Kong",
+      "ok": true,
+      "count": 6,
+      "error": null
+    },
+    {
+      "id": "foodie-hk",
+      "name": "Foodie HK",
+      "ok": true,
+      "count": 10,
+      "error": null
+    },
+    {
+      "id": "hk-editors-picks",
+      "name": "Time Out / Tatler / SCMP Dining",
+      "ok": true,
+      "count": 10,
+      "error": null
+    }
+  ],
+  "dailySpotlightIds": [
+    "the-chairman",
+    "torikizoku-kwuntong",
+    "pico-cafe-taipo",
+    "samsen-wanchai"
+  ],
+  "bookingRadar": [
+    {
+      "restaurantId": "wing-central",
+      "name": "永 WING Restaurant",
+      "platform": "SevenRooms",
+      "windowType": "今晚 00:00 HKT 準時搶位",
+      "targetDateLabel": "1月16日（週六）",
+      "targetDateIso": "2027-01-16",
+      "tip": "提早 30 日午夜開放，須備妥信用卡經 Stripe 授權，72 小時內取消收全額。",
+      "url": "https://wingrestaurant.hk/reserve"
+    },
+    {
+      "restaurantId": "the-chairman",
+      "name": "大班樓 The Chairman",
+      "platform": "官網網上訂位",
+      "windowType": "官網定時釋放＋候補監察",
+      "targetDateLabel": "1月16日（週六）",
+      "targetDateIso": "2027-01-16",
+      "tip": "只限網上預約，如已爆滿建議即刻登記候補名單（Waitlist）。",
+      "url": "https://www.thechairmangroup.com/"
+    },
+    {
+      "restaurantId": "lai-ching-heen",
+      "name": "麗晶軒 Lai Ching Heen",
+      "platform": "SevenRooms",
+      "windowType": "提前 2 個月開放海景枱",
+      "targetDateLabel": "2月15日（週一）",
+      "targetDateIso": "2027-02-15",
+      "tip": "週末飲茶及維港窗枱最快清光，建議今日鎖定兩個月後慶祝日子。",
+      "url": "https://www.sevenrooms.com/reservations/Laichingheen"
+    },
+    {
+      "restaurantId": "ramenya-shima",
+      "name": "拉麵屋嶋 Ramenya Shima",
+      "platform": "inline",
+      "windowType": "本週末黃金時段搶位",
+      "targetDateLabel": "12月19日（週六）",
+      "targetDateIso": "2026-12-19",
+      "tip": "銅鑼灣 Tabelog 4.03 分神店，週末午晚市經 inline 提早數日訂位免排隊。",
+      "url": "https://inline.app/booking/-OnVw6Q53heK2HNHUnux:inline-live-4/-OnVw6Xj6bgisE30ZZvj?language=zh-hk"
+    }
+  ],
+  "restaurantSignals": {
+    "ramenya-shima": {
+      "score": 97,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "bbbond-central": {
+      "score": 99,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "the-chairman": {
+      "score": 100,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "wing-central": {
+      "score": 98,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "ankoma-cwb": {
+      "score": 95,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "teppanyaki-tempura-shun": {
+      "score": 94,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "the-chater-central": {
+      "score": 91,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "ganso-hakata-yatai": {
+      "score": 93,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "coucou-hotpot-cwb": {
+      "score": 89,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "samsen-wanchai": {
+      "score": 92,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "thongsmith-wanchai": {
+      "score": 98,
+      "mentionsCount": 7,
+      "recentMentions": [
+        {
+          "title": "韓國過江龍| 人氣年糕鍋「青年大邦」登港一週年！必試全新「咖哩三兄弟」35cm超長年糕鍋＋香港限定黃金蟹粉釜飯",
+          "publisher": "U Food",
+          "link": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxQbTVSQTJVZWFOejVPN3RTX1ZPbk4zMEJZN1NQdWdGeXJ3WGpaeEl4N3hYVjdFUmlzQW5RVW01SUh4SDU5NWNhSzVJNkVrZWs5U1M5RWlldTFsaU9WVkUtSnE2azBPM2VjVzJUTHI1WGdKbGpOVWhabFBqXzRUdkQ3WGNfOE1HQ0FHX1ZhYThpVl9GTGx2Q2Q1bThNc2Nodkw5SVk4a3hZVk1NYnVOeFF2cVU3cU5ZMXdmRk9WTHdMcGgzVWZURTZlTjBFclFvVy1qcHhpNjhOZlB3U0ZVN3FvZ1VGT3VSbDV2ZnMzUXBtTmZESnExd1RsQkFvZFdHNTRaU0xneUQzR3EyazNCNlRiTzVId3JCUXZwZmlVcERlOWFlSUJQRnlfWmFwNEttNEFqRDBralktaDE2RElicTdwUE55R0FRYkhoeVFLc3pNQ3E3TFdLN21FVTZPOHlHWU1SbElQdl9OTGhzNmZGZ2p4ZEJMNDZoNmR0V1FSYnBjTWRvMEZDOXRueFg3b3VlUzV3THlYY3VMRldzSmxSWGFQODc5ampFbmIyOGpvMzI3SFAwaEFROXZDaEZnbGo3Tkl4RDYzUl9xdUZ1aVVWN3E1ZHFmbHNTMUZrM0lnLW1GaER6Z0Z0YmpCWXNXbi1BOE1aWnpiTC1ERFhiSVN1TGU2Rm4tWkhRbmdIcTkzQ1h4SzN1dmlKNjF5RjJxWk1kQ2txaFpTYmRmTXJYUXFsbzJuM3BOVTgtd3ZLTFg5OFE3ME51ZUF2RERnZGVudXdCbGNaTWxRbVN0UnZXdDRhcF9rRUVKVXlnVFdJb05FSU5Oa19HR0E?oc=5",
+          "publishedAt": "2026-12-14T08:41:15.000Z"
+        },
+        {
+          "title": "【12月新店指南】香港10間話題新餐廳登場香港首間LV Café / 全新美食街/ 過江龍火鍋店(附訂位及排隊貼士)",
+          "publisher": "UHK 港生活",
+          "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOdjA4Z3JFTlhrUUZtLVNWQktpTGlLQl94a2tWZW1RT1NOa08xNVhKTWxzWkFoM0Fqc3cxYVZVUGQ0cjRjN0xGeVNjblotUVB5ZDZVOTJiUTMxS19xMF93d21MVlVYR3BfUUYzN2hZTnJabzZnOXFCWUtRbU9Qd2lKZXFVbGdiam5FR1NuUlA5VEFzRlFPcUFPb3NCVWtHSjNvLUxQNVVuQkRkRVBwT01LWG1PNnpYM0Y0MUVBU29IQmw5dU45MWltRkRfSzBhQk9LTVFHWWJWVUMxX1pHaXJnSWtUN2FMZVVXT0t2emRuNU11Z09Qd2pxMU9qX0NuNkNpVU9GTXVGN2dUeWxJdzMweXhkeU05dmZiUFNzLTZ3TUFyZi1wYmo4bnRHWlNHTDQ2b1hIZHk4VXNDZmdTaDctNmFPNUtja3I4clRWenJKSllUMVU2cU55U3BEdTVtMkRFeUJ6Uk1HTHh6MkxkMWVLMkMyb3RreFMyMC1GbTBfWEgwSXJnbjdLaHhiUmVVaEpMbXJaWTZ1R1lhZnJGT3JTYndFWW1wUHNTVV96eDN5YVR5UGVqTW1QLVRCWXk2N1NKdUtoMlhtTy1HOVhEd1hnZjh5SXlZdERvWFJwcTl1SW85bFZTbzktUFhR?oc=5",
+          "publishedAt": "2026-12-11T08:00:00.000Z"
+        },
+        {
+          "title": "九龍城美食28間｜沙嗲火鍋／過江龍／高質咖啡店／居酒屋／泰國菜",
+          "publisher": "香港01",
+          "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxNOW1SdlByR0Y2UUVjSmhfcEliQVNKU2xrZHlvaEZzZ0N3Q2o0X3pkS1Q4LVdES0dEU3VmWFAxNERMMFlicUF0NlBjQjJyQkpOcndWUEdrR25UTENWUHM4M2dBNlc0WmZBX2EtdFQ3aXlNUlg1Y0NoYm9ydk9KMjNCdUxVS0VzdGRrU2hIb0dRLU54cXRjcW03WVhMYlBqOGthbTlPeXN2WTRBc2pyOV9HRHF6Qi1WeHNUbzdleU9nV0NWa1dla1k0T0FDNFZxR0dKRloweTZMSUdWOERGVkNsTGFOakp2VFFnMk1QYzBCVm5yaE5fRmhLUDZaSGJNLVI5ck8yUmRtd0lpWC1XRGM3U01QcndIVnJiTUZ2WG5oLXRaMVNqNFplMmFNYUNuc0tNdjMwS1ZVdXlQSlZpRTBHQzdIc1RSS2VJWFRtd1RQb0tPMHhHYWtaQXNpY1AweW1oY0IzT25LZ2dXbjJ4ZWZYRS1fOWNoSGhJOW9JbmFLbFppcHpJNXAyWEpjTW55bmF0?oc=5",
+          "publishedAt": "2026-12-10T02:28:36.000Z"
+        }
+      ]
+    },
+    "focazzina-central": {
+      "score": 87,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "bakehouse-soho": {
+      "score": 95,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "daichi-no-udon": {
+      "score": 95,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "sushizanmai-tst": {
+      "score": 97,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "torikizoku-kwuntong": {
+      "score": 98,
+      "mentionsCount": 1,
+      "recentMentions": [
+        {
+          "title": "Tea or coffee? Where actress Yvonne Chapman goes for both in Hong Kong",
+          "publisher": "South China Morning Post",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWkhfSkRMWlR1MzhzM2tMZDNfYXBXQ0lUOTFSalBlUjNYZkpkVzJxLUhBbnBnZFRhV2tfbVlZN3Y5RWtXY2dibjFPcHZ0a1dxVWVTNjdwbkZ3T0UwSFgwMjlCT2ctdmstajNMWWtTZldZMjhkVXFCQndmTjQ1NFVRODQ4TkRqcC1GUTFGNjl0bTRpNF94ZVZZTU1UczRPdmpGTjhodm1hckh0dWxKaG1JdEhrN1pWbW5pemphWNIBvAFBVV95cUxQYlFfd3F3bG95Z0dFSk1iN29CRlVXXzQ0RzRiUWo4Y2xWWlNGOVFnWXl3S1dYelVHWUd6ZXkzaE5KTmlXblhJampUVkVDeWN2aG40NDF2TkwxNG9lTnh6dUdlSE9zSmJ3dUptSmhPWS1Vdjl6dEhjY01hZTFzRDN4Z2JqSjJBVDU0a0wxSmFQWGNsOUFJTV9MLUl0LUlzcXdHRGZFQWJDbGpiRWp3S04yWWIyelB1M1lvWGF4dg?oc=5",
+          "publishedAt": "2026-12-09T08:15:06.000Z"
+        }
+      ]
+    },
+    "lai-ching-heen": {
+      "score": 96,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "bayfare-social": {
+      "score": 93,
+      "mentionsCount": 1,
+      "recentMentions": [
+        {
+          "title": "What We Really Thought About Bar Camillo At Rosewood Hong Kong",
+          "publisher": "Sassy Hong Kong",
+          "link": "https://www.sassyhongkong.com/inside-bar-camillo-rosewood-hong-kong-interview-lorenzo-antinori-eat-drink/",
+          "publishedAt": "2026-11-25T22:00:57.000Z"
+        }
+      ]
+    },
+    "soi-29-tst": {
+      "score": 92,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "siaw-8-tst": {
+      "score": 93,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "butter-bar-saikung": {
+      "score": 89,
+      "mentionsCount": 0,
+      "recentMentions": []
+    },
+    "pico-cafe-taipo": {
+      "score": 93,
+      "mentionsCount": 1,
+      "recentMentions": [
+        {
+          "title": "Dining news: Fuchsia Dunlop returns to Hong Kong for a Grand Majestic Sichuan collaboration, Little Napoli hosts pizza rave, and more",
+          "publisher": "Tatler Asia",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KTFNxZl9lNUtVMVVfVlJCZ3RmMEcxOU8tVjlUd1A0a2hBLVJhV1FXSXhxOHJmekNXUFd0N2pGOHBhMFJib0o1UWxkMTR5QlUzREh6aDN2cFZlQTNRU0h0Y0l0NHF2UDZZdkhfOUNLY3RTaWxwUUE?oc=5",
+          "publishedAt": "2026-11-27T12:47:36.000Z"
+        }
+      ]
+    }
+  },
+  "liveBuzz": [
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "‘I don’t drink iced milk tea’: Alice Mak debunks AI images of her dining alone",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWXFnRjNTYi1nUlduMUdycTA3VDBqWmxSMEpQYzhUYUhFd1VOQ01jdGFjTXh4WHJSeWM5ZTNTd0NzQ2JYdG1LVXh0MjdhLUs3MW5JWmFXVV9RRnp2SURsUUgzZ18ycS1YdmtpNTlGZ3VqeXJhQmhCeW1XNE9taGx5OWdGd1JRQldYV0otbmQteGdwNGItU0xmdXlGVC1laFlocFRvSUg2OUdEM3Y4dmdYOVRVRjdaU0R4SGZuMlBYUVZad0J4dlNRWVNTSdIBywFBVV95cUxPbTlCazVpbThMdnJrLTVUS0ZTNFZTYzBNXzFuRmZlQ3BrZXozQkphY0VzVlF4RFhJTnktcHBtaExlaTRUcHdRVzRZd21qTkVQUHBvZDdvcnl1MnlnT253SjlSbGxBN2ppSlBiWUZBbERLYVZZVFBWWThuOUNRMnRNeHduSGZNNktiRnpIeWFoVVh3Y1ZDSHFYZWlvclNtRS1HVTF6NFNvX3Uwd0dkX0lxTjNNb25GaE5venUzWEcxRGhaU0dsOUkteDRvcw?oc=5",
+      "publisher": "South China Morning Post",
+      "feedId": "gnews-hk-en",
+      "lang": "en",
+      "publishedAt": "2026-12-16T14:56:18.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Hong Kong to host The 50 Best Restaurants Asia 2027",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbWlUVC10MnMtMVpEbW1RS2xnYlc2SmZ0N1NSeUpfcWxQdVJ2N2dGdTJzT0dYNVJPWWdiaEtoVkxfa2ljSnB4Z3Etc0E4dkVXUmVUM2NBVk9nVndIMHJBZGNxU2xfZHdxNmtxSURVMEpXWlZKbkZWZTFteUp2OHNVaDNFd2x4YXZ1VDhB?oc=5",
+      "publisher": "the50.com",
+      "feedId": "gnews-hk-en",
+      "lang": "en",
+      "publishedAt": "2026-12-16T11:48:36.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "🩷必食😊開心果醬日式疏乎厘班戟| U Community 社群平台",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNdU5jNXQzeWpHdGxEbWNRbWtDOVlsbk51T21UTVFJMEt4bjZPX0J6UEhzQTlqdFZQek1wUjU3dUNJTFRraWtjTkVIZDV0TDBKSkR4OVZVY2xCU3RaUTBacjhZNjkzUGZHbExxR0NkV0h2MmFCbFcyLXIzdGFoVm5vSUNadWNuLU9WRm9UaXlSWHoyUWl5UUpxRk1SYUM0b21sR1F4WTlkSnpYU3hHdHQzRW5hc21TRF9UMGJ0M2dSLVFFV2NYN2hvMFAyalIzdzRIQ1RMdzZhNjRRTkp3V01LZ3hTUi1uUzE3emJhSXotOVlwaC1DRGpiaHQ1Z0JJUU5RU0w3ZzJ4OGlQdHVfeDEzTTlDdHdsMlo4TFdybUhORmdWdzVyUU9QQjBRdVgxS285d0pXanQyM09kbHNqdjlMQUJ5ejJreWtWUDJYYnpIWko?oc=5",
+      "publisher": "U Lifestyle",
+      "feedId": "gnews-hk-hot",
+      "lang": "zh",
+      "publishedAt": "2026-12-16T11:43:01.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "排隊人氣"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Le Cafe Louis Vuitton opens at Hong Kong’s K11 Musea. What is a meal like?",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWlNM3ZTTXdtdVc5Zk9odWRVcHpJc1IzdUZPQjZaTENNMjNyNGN2NFpXekJNYlpzbi1UNTdlejVZWFBDejFWYlRGUkdMcEJiMTVqT0UxOVNIMFVHa0Rwd3FWVnl4cGRVZy1aWS1YVllkaUFhQS1lN0Z6VmZFN09RdERoQmh6LTk4R1ZvM19OSU52a3piS3lXTjdTN1ZpRHJzdXU4QmhBYVd3OWptdWMtREI5Ny1VZTjSAbcBQVVfeXFMUDUtd1lTNDFnQ2luamllVkZEOWF1ZXljSGpkZndoRUdVUFNBclcxdVhkMDRvRjh4dWdNYll0VnZ1cmNMcnZfVW05bExTbldRV3NXeUpxOW1qQzNTS0VWSjFuSzB0Y3RKOXhjdlJOaFhhZzduQ1Y0eXQ2b1NFdmttMmljdUhSR0p2MXNuOS1iQW1CYmJmc3I4ZzJKN2V5bk4wTkI0OUttTl9hUjc1M21nQmk3ZEx1cUlj?oc=5",
+      "publisher": "South China Morning Post",
+      "feedId": "hk-editors-picks",
+      "lang": "en",
+      "publishedAt": "2026-12-16T10:15:06.000Z",
+      "districts": [
+        "尖沙咀"
+      ],
+      "topics": [
+        "話題新店",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "‘Like a Wong Kar Wai movie’: Inside Louis Vuitton’s largest flagship merging retail, art and dining",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEVuMy1ob0lGdzRQbENjSWRDSWUxcVlHeDk5V2VnVC1IQ0wwS2F6MVN0YzU2X1o2dUNkc3c4QTAyQ3Rad2t4WnVGd1d4Wm9lSmxLZy1laDhqZFhVZ00tUHRCVmNNeFZENl9IbTFpME1ha19remx6UjVUQU5FODAwOHZpUmRHSHFWTmhDb0tScTR4YVB0M2RLUXl3RXhWTFV5ZWlfZW43QjlqeEdjakhLUjJ5YlJBSEgxSkV1cEMzMzV6aF95VHpobThuaw?oc=5",
+      "publisher": "The Straits Times",
+      "feedId": "gnews-hk-en",
+      "lang": "en",
+      "publishedAt": "2026-12-16T10:05:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Hong Kong to Host Asia’s 50 Best Restaurants Awards Again in 2027",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUNwTWRMYlNOamZWRlN3LU9CVHFpTk00bTV5eFd3ZnY4NC1GbFRnbHpPMDZGcXd4S2dyRkdLb3FLeTVSVXhYbE45Nlc0bkpWMTRQSU9hZVUyZU9lY2JjTkpPVDUwR1J2TFczTHE5Njh4ZU0yOEROUUlfSldsV0tULVZTVzUzb1lUM01HSGk2dG1ySnZxdWpMNHlHcUp4ekdF?oc=5",
+      "publisher": "China Labour Bulletin",
+      "feedId": "gnews-hk-en",
+      "lang": "en",
+      "publishedAt": "2026-12-16T08:34:12.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Venchi to open new flagship store in SoHo in H1 2027 taking over former Lush store",
+      "link": "https://www.afoodieworld.com/blog/2026/12/16/venchi-flagship-store-lush/",
+      "publisher": "Foodie HK",
+      "feedId": "foodie-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-16T08:20:00.000Z",
+      "districts": [
+        "中環"
+      ],
+      "topics": [
+        "過江龍",
+        "話題新店"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Juicy goose, pasta, wine: Morocco-born chef’s top Hong Kong restaurants",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT3VWeVNiQlQ3clA4TXk5YnJKS3Rucm9yQnBYbTFrZ3NRS0hEbzdDeFV1NGZUV3NXc21UTXpOZjVZQ29rdzNoXzFrLXJwdU9zZFgtUmExQTB0aUVvQUQyOXNSc1VUUXg2NWxhS3YxRDFhMk9iR2ZMbUZuUmVVY0hRZUo0ZUo5YXl2Z0I4UzlIYW03TkNmYXRaSXVLTjVlU0tKWHV6ZEVzMkRuVHRDbXhEdWM2X1d4djZwaWItaEZKREl0VXfSAcMBQVVfeXFMTm5DZ2NyT1Q5VU8xbHpYYUpVMmpYVzNGanI0NllhY0JUbVlHNHZNUTlUVjYxSkZQQlBXb2sySExyaHhaSnd6c1ZVYUNUY0NUTWJWY0o4REV3ZWhWRkd1ZE9SQzZ1N0g0V0I0amh2UkFTTjBEWURZVnJGdEFJNTdjYS1DNm5ZbUUweEUyS2FHbGhZYy1fbFMtRjFSYl9jb3pIZHZqZ0d1eGU4eXljSjJ0R0FOQXRnZ25WSlhZYXc5LWpQYjlV?oc=5",
+      "publisher": "South China Morning Post",
+      "feedId": "gnews-hk-en",
+      "lang": "en",
+      "publishedAt": "2026-12-16T08:15:07.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The best restaurants for lunch in Central",
+      "link": "https://www.afoodieworld.com/blog/2026/12/16/best-lunch-in-central/",
+      "publisher": "Foodie HK",
+      "feedId": "foodie-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-16T04:09:45.000Z",
+      "districts": [
+        "中環"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Japanese handroll bar Roru Baru to open second location in Central this December",
+      "link": "https://www.afoodieworld.com/blog/2026/12/16/roru-baru-central-location/",
+      "publisher": "Foodie HK",
+      "feedId": "foodie-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-16T04:06:36.000Z",
+      "districts": [
+        "中環"
+      ],
+      "topics": [
+        "過江龍",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Best new restaurants to try in Hong Kong right now! (2026)",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSmdEa01TMERQTFJGdVQxYVRWeEM2QXdhVlRmZjd4SG5lblc2cXY1YlNucW1EZFFJcEo3eW5sTHJJZW1hVXVITnpiS2FOeGZvQTVvSE1tRGdYYmNybU9pdE15NFFEekFtWktrbHp4S2JvZ3VkbzI1Yng5eXIyQl9SakZmcEpyM0Ywb2FKR9IBkgFBVV95cUxNa2VzbmJSZkFydGJNWGFPdHljN3lVTENkYWhZTmRYMGwyRFZLb1NZbU9yejdfSXpUSzhDQlhwbzFkbk5nWGJfRV8tblNXT0Y0b1BYTVc4YlpMdnRXT05Fdk5PNXZIQUxhUGo3NDQxZUN6T1JVWmNMV1FqbHdnbFhSZXNVQzZ5N2dNb25BdmYxa2Q0QQ?oc=5",
+      "publisher": "Lifestyle Asia Hong Kong",
+      "feedId": "gnews-hk-en",
+      "lang": "en",
+      "publishedAt": "2026-12-15T15:00:16.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "話題新店"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The best dim sum in Hong Kong for your yum cha needs",
+      "link": "https://www.afoodieworld.com/blog/2026/12/15/best-dim-sum-hk/",
+      "publisher": "Foodie HK",
+      "feedId": "foodie-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-15T02:33:31.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Central ramen shop NEXT Shikaku closes after four years of oyster ramen",
+      "link": "https://www.afoodieworld.com/blog/2026/12/15/next-shikaku-closes-hk/",
+      "publisher": "Foodie HK",
+      "feedId": "foodie-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-15T02:20:51.000Z",
+      "districts": [
+        "中環"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "韓國過江龍| 人氣年糕鍋「青年大邦」登港一週年！必試全新「咖哩三兄弟」35cm超長年糕鍋＋香港限定黃金蟹粉釜飯",
+      "link": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxQbTVSQTJVZWFOejVPN3RTX1ZPbk4zMEJZN1NQdWdGeXJ3WGpaeEl4N3hYVjdFUmlzQW5RVW01SUh4SDU5NWNhSzVJNkVrZWs5U1M5RWlldTFsaU9WVkUtSnE2azBPM2VjVzJUTHI1WGdKbGpOVWhabFBqXzRUdkQ3WGNfOE1HQ0FHX1ZhYThpVl9GTGx2Q2Q1bThNc2Nodkw5SVk4a3hZVk1NYnVOeFF2cVU3cU5ZMXdmRk9WTHdMcGgzVWZURTZlTjBFclFvVy1qcHhpNjhOZlB3U0ZVN3FvZ1VGT3VSbDV2ZnMzUXBtTmZESnExd1RsQkFvZFdHNTRaU0xneUQzR3EyazNCNlRiTzVId3JCUXZwZmlVcERlOWFlSUJQRnlfWmFwNEttNEFqRDBralktaDE2RElicTdwUE55R0FRYkhoeVFLc3pNQ3E3TFdLN21FVTZPOHlHWU1SbElQdl9OTGhzNmZGZ2p4ZEJMNDZoNmR0V1FSYnBjTWRvMEZDOXRueFg3b3VlUzV3THlYY3VMRldzSmxSWGFQODc5ampFbmIyOGpvMzI3SFAwaEFROXZDaEZnbGo3Tkl4RDYzUl9xdUZ1aVVWN3E1ZHFmbHNTMUZrM0lnLW1GaER6Z0Z0YmpCWXNXbi1BOE1aWnpiTC1ERFhiSVN1TGU2Rm4tWkhRbmdIcTkzQ1h4SzN1dmlKNjF5RjJxWk1kQ2txaFpTYmRmTXJYUXFsbzJuM3BOVTgtd3ZLTFg5OFE3ME51ZUF2RERnZGVudXdCbGNaTWxRbVN0UnZXdDRhcF9rRUVKVXlnVFdJb05FSU5Oa19HR0E?oc=5",
+      "publisher": "U Food",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-12-14T08:41:15.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "排隊人氣"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Bill’s Bar & Bistro review: modern immigrant Australia on a plate made for group dining",
+      "link": "https://www.afoodieworld.com/blog/2026/12/14/bills-bar-bistro-review-modern-immigrant-australia-on-a-plate-made-for-group-dining/",
+      "publisher": "Foodie HK",
+      "feedId": "foodie-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-14T02:32:21.000Z",
+      "districts": [
+        "上環"
+      ],
+      "topics": [
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The best oyster bars & deals in Hong Kong",
+      "link": "https://www.afoodieworld.com/blog/2026/12/14/best-oyster-bars-hk/",
+      "publisher": "Foodie HK",
+      "feedId": "foodie-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-14T02:03:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "優惠・放題",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Can we recreate award-winning cocktails in Hong Kong?",
+      "link": "https://www.afoodieworld.com/blog/2026/12/14/can-we-recreate-award-winning-cocktails-in-hong-kong/",
+      "publisher": "Foodie HK",
+      "feedId": "foodie-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-14T01:28:23.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "話題新店",
+        "米芝蓮・獎項",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "C108 shakes up festive cocktails inspired by the film Home Alone",
+      "link": "https://www.afoodieworld.com/blog/2026/12/14/c108-home-alone-cocktails/",
+      "publisher": "Foodie HK",
+      "feedId": "foodie-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-13T23:00:00.000Z",
+      "districts": [
+        "中環"
+      ],
+      "topics": [
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "The latest updates, menu launches and dining news in Hong Kong",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBETEJYelFUQlB0eUdXUTdaX0V3QVE1bmUzUUhWNG9iVkk3RXh4dHJmX0h5SExJbUhKWFlBdDhTbTJUTS1VN2Fjd3hDRWVNbGNXNGFWclNTWU9jbTRlbjhXTzFTZkxOSW82RHBMM0t1anYzRkkzVEE?oc=5",
+      "publisher": "Tatler Asia",
+      "feedId": "hk-editors-picks",
+      "lang": "en",
+      "publishedAt": "2026-12-12T11:03:45.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "香港大排檔推薦︱逾10間必食地道大排檔推介！黑椒薯仔牛柳粒／風沙雞／椒鹽鮮魷／紅燒乳鴿／潮州滷水",
+      "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQc2xIcEZkMVBkT01ndVNwaDhPLXAxZDZQSk0tY1BXRTExQ210R01MZTAwTy0wLU5EcFBHandfNTVDb0Z4RFRiTTNtYjJoek5uTmFZMEFXTVVPRm1yQi1QV2QxYnFiQU42bVBqUWVzQlRHLWNIYl9UVi12OWRlNGIzX3Jvb3VyWnowVnNxaC1rUk90N3hUQUdKUF9fZXliaFR6ejBxU3V4NVdlU25iZWEyR3B4R083VGpfYklyZF90QXRzZHBUYU9fcUdKeTljYWdQQ1dqU0tsODc2czJrS2xKOWFpYkVvQjh1SVV0bkVUYkE0OTVsek1Wdm1PMnlRaXN0WFlFYmVOSnRXNVpEb2J4azZ3am1sX2RQX0Y3MTFhc18xdDFxdDBhUHZ2VS0wYllieEVFSGttUlk2SkV0OHgzUktnZHp2Q0UtWFJJZHpOQUo3Nlh2MWdmeDRsSXhnajJMS0lGVkExZlZsX3lQT0I5SUhfakoweW5yUkIxOW5DQmlYeXlJVDRzcTNlU2FlS1RENlF5eVByOGVnLXExMHlmcG9TU1NEaWJCbnB5WFFR?oc=5",
+      "publisher": "U Food",
+      "feedId": "gnews-hk-hot",
+      "lang": "zh",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "排隊人氣"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The best New Year’s Eve menus and parties for Hong Kong to welcome 2027",
+      "link": "https://www.afoodieworld.com/blog/2026/12/11/new-years-eve-menus-parties-hk-2/",
+      "publisher": "Foodie HK",
+      "feedId": "foodie-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-11T10:45:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Lucciola Hong Kong Debuts Regional Italian Menu",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUXlEMmJVZGppM1JuN1pMaFpEdlE3a1JDcHhidUJIVXRqVjJnTW0wclBoajFiYlRILUhCMDVJUmJiUGhsaDBmekJpTlpBSkNiMHp2aFRtdFJxRmxvWGdfVFVRTWNnNHZVd2hUQTg0VDU0bXlOS0IzZ2I5NDF0dHRUUjNTQXF1SVB2b0E?oc=5",
+      "publisher": "Food & Beverage Magazine",
+      "feedId": "gnews-hk-en",
+      "lang": "en",
+      "publishedAt": "2026-12-11T09:41:10.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "話題新店"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "【12月新店指南】香港10間話題新餐廳登場香港首間LV Café / 全新美食街/ 過江龍火鍋店(附訂位及排隊貼士)",
+      "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOdjA4Z3JFTlhrUUZtLVNWQktpTGlLQl94a2tWZW1RT1NOa08xNVhKTWxzWkFoM0Fqc3cxYVZVUGQ0cjRjN0xGeVNjblotUVB5ZDZVOTJiUTMxS19xMF93d21MVlVYR3BfUUYzN2hZTnJabzZnOXFCWUtRbU9Qd2lKZXFVbGdiam5FR1NuUlA5VEFzRlFPcUFPb3NCVWtHSjNvLUxQNVVuQkRkRVBwT01LWG1PNnpYM0Y0MUVBU29IQmw5dU45MWltRkRfSzBhQk9LTVFHWWJWVUMxX1pHaXJnSWtUN2FMZVVXT0t2emRuNU11Z09Qd2pxMU9qX0NuNkNpVU9GTXVGN2dUeWxJdzMweXhkeU05dmZiUFNzLTZ3TUFyZi1wYmo4bnRHWlNHTDQ2b1hIZHk4VXNDZmdTaDctNmFPNUtja3I4clRWenJKSllUMVU2cU55U3BEdTVtMkRFeUJ6Uk1HTHh6MkxkMWVLMkMyb3RreFMyMC1GbTBfWEgwSXJnbjdLaHhiUmVVaEpMbXJaWTZ1R1lhZnJGT3JTYndFWW1wUHNTVV96eDN5YVR5UGVqTW1QLVRCWXk2N1NKdUtoMlhtTy1HOVhEd1hnZjh5SXlZdERvWFJwcTl1SW85bFZTbzktUFhR?oc=5",
+      "publisher": "UHK 港生活",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "話題新店",
+        "排隊人氣"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The Best Afternoon Tea Sets In Hong Kong This Winter 2026",
+      "link": "https://www.sassyhongkong.com/sassys-guide-afternoon-teas-hong-kong-eatdrink/",
+      "publisher": "Sassy Hong Kong",
+      "feedId": "sassy-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-10T22:00:16.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "2026香港新餐廳推介：每月更新推介餐廳及酒吧名單",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlc3a2k2aDdFOVFfS3ItUnoyX2lKcm1RTEdQa1FleDFMVlI1Wm43WF9zNXhTNWM5SEMwd3pWakxTQXJvbUNQdTNwcXlVTXhmbFBSRHBHQjdWalZJVzZDd1BYbENZWTdCR3ViSUcyQzByUjlhSW9pUjZlT201N1dDTkxTTUg3NzU4Ny01aTZ0Z1pQU3hmTVVTQmgzZzhJNmZYak1Ib25TQlpYcmRYVWc?oc=5",
+      "publisher": "Time Out Hong Kong",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-12-10T04:57:27.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "話題新店",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "九龍城美食28間｜沙嗲火鍋／過江龍／高質咖啡店／居酒屋／泰國菜",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxNOW1SdlByR0Y2UUVjSmhfcEliQVNKU2xrZHlvaEZzZ0N3Q2o0X3pkS1Q4LVdES0dEU3VmWFAxNERMMFlicUF0NlBjQjJyQkpOcndWUEdrR25UTENWUHM4M2dBNlc0WmZBX2EtdFQ3aXlNUlg1Y0NoYm9ydk9KMjNCdUxVS0VzdGRrU2hIb0dRLU54cXRjcW03WVhMYlBqOGthbTlPeXN2WTRBc2pyOV9HRHF6Qi1WeHNUbzdleU9nV0NWa1dla1k0T0FDNFZxR0dKRloweTZMSUdWOERGVkNsTGFOakp2VFFnMk1QYzBCVm5yaE5fRmhLUDZaSGJNLVI5ck8yUmRtd0lpWC1XRGM3U01QcndIVnJiTUZ2WG5oLXRaMVNqNFplMmFNYUNuc0tNdjMwS1ZVdXlQSlZpRTBHQzdIc1RSS2VJWFRtd1RQb0tPMHhHYWtaQXNpY1AweW1oY0IzT25LZ2dXbjJ4ZWZYRS1fOWNoSGhJOW9JbmFLbFppcHpJNXAyWEpjTW55bmF0?oc=5",
+      "publisher": "香港01",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-12-10T02:28:36.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Tea or coffee? Where actress Yvonne Chapman goes for both in Hong Kong",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWkhfSkRMWlR1MzhzM2tMZDNfYXBXQ0lUOTFSalBlUjNYZkpkVzJxLUhBbnBnZFRhV2tfbVlZN3Y5RWtXY2dibjFPcHZ0a1dxVWVTNjdwbkZ3T0UwSFgwMjlCT2ctdmstajNMWWtTZldZMjhkVXFCQndmTjQ1NFVRODQ4TkRqcC1GUTFGNjl0bTRpNF94ZVZZTU1UczRPdmpGTjhodm1hckh0dWxKaG1JdEhrN1pWbW5pemphWNIBvAFBVV95cUxQYlFfd3F3bG95Z0dFSk1iN29CRlVXXzQ0RzRiUWo4Y2xWWlNGOVFnWXl3S1dYelVHWUd6ZXkzaE5KTmlXblhJampUVkVDeWN2aG40NDF2TkwxNG9lTnh6dUdlSE9zSmJ3dUptSmhPWS1Vdjl6dEhjY01hZTFzRDN4Z2JqSjJBVDU0a0wxSmFQWGNsOUFJTV9MLUl0LUlzcXdHRGZFQWJDbGpiRWp3S04yWWIyelB1M1lvWGF4dg?oc=5",
+      "publisher": "South China Morning Post",
+      "feedId": "hk-editors-picks",
+      "lang": "en",
+      "publishedAt": "2026-12-09T08:15:06.000Z",
+      "districts": [
+        "觀塘"
+      ],
+      "topics": [
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "【2026微醺地圖】盤點香港Top 10必去酒吧 過江龍Gokan超難Book、Argo絕美溫室打卡一流",
+      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOUmJVSEZnaEFrS2dQVUZaa0sxel9KbkdmNEYycWctYVNlSTNJOGlxcFloSVBaU3RtN2RSb0QxUkduNmZRdzFHYU1NTVVRWHZiYUN0VE5NOExtOGNrZWtsMC13b09EYXh0bUtpNFZ5dFd4azd1c2hOd08zbkpzYUJsSWc0blhNNzlqRXVEMWN1TzNxdDhYWm1FejU2VlpyQllXRDV5WEc3SW9JQ0pXX3NNX1ZvRS1fNXd1UkNyREc2OFhsc1h2Y2kxNWtzNC05dUF1bGRZVnY2NGt1MmJXRDNmLW5rbW5DN1Q2MzcxbnFkS0Jwa0ZxcWNaSzU2bFJjcXBuUUtGd1pfN1hrYmVuR3NlRi0wUGNvcm1NZWc0Vmkxc2xYaGotUElQV05yVXRDUUZhZ2dCWF9sem0xZzdoX2hDZl80SzByQWlIZEQ1NUQzZjhJWkJRTVZ4N1JKalZxUC1JZTd3TW1fdTY0MWx1X3p4WjBqRWs1dzdrN2xYUVRidVdzbFBCR0VzVWQtcGp0UDdKSGFTVFZ1RkNrVjJuZWo0RkJ5b3pJNWxxeXN3?oc=5",
+      "publisher": "UHK 港生活",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "香港美食推薦2026｜香港必吃餐廳逾30間 吃遍尖沙咀旺角銅鑼灣中環／附米芝蓮名單",
+      "link": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxPeHY1NWpuOC1ldjJiVFdpUmlqazhmdFZZSW5iZnZOeVRKbThYU2dyd1Bvc0xtMjNIeHNyNkt5LUUzNnRTc3l3eGlWZ0IyUlZ4bzZZRl9fdVBUaHhHWTdmcU41NDFrNjhUb0FLeVN1b21wSEZnRVU5STNaSDU5Sl9mUUJSNmc5eWU1TmVRT25yMzcxNnZEWXdIbXE5bXF6ZHlQUjNOcFdSQWp3c1lDdVVhVUkyVUw5VXlBWFdqLVlKRllnWHIwMmJ1a2E2clM2MWNwQjVUZnFpcVJLZldPTktTVlBlSTA2TkE4WElvbDNRbTVWZUVlNVdVWm5ERng5ZTMta0xFSzZzNHRTM2gwRFRWV1AtUm9JQ09yTTF3R3BmT3ZhUTZBSU5OVmU4R1VDeW9BbWhYc01wOVNEQ0x5UnlwNjQ3ZVV1VDNRVzdkUmJNVTloZ3NzRGE3ektsSE52c2RvLUFxWkVzNGt1MDl6YnNtTkNEQjYtMlVhdHcyaDRlbE43RFIwNmFYbThPU0daaE1wUmVTeXo2R1N0RWlZdlB4YWw0dkliU2VFU25HZzl6b0Q0VlhBUmZzSVN1R2g4cEZ5WUJDYlUwQ3pObHVHUnNpcTdiU2dHMlBFTTJudW1YZTdteE8wcG5FYg?oc=5",
+      "publisher": "U Food",
+      "feedId": "gnews-hk-hot",
+      "lang": "zh",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "districts": [
+        "中環",
+        "銅鑼灣"
+      ],
+      "topics": [
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "‘This is really a Hongkonger distillery’: story of new Scotch whisky maker Kythe",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMFA0WE1samxxdEpVRVZaNkZnbTRDWUt2cF9mRmh1eVc0bk84RjNLYks4dHRxb2wya2NGRVQ2OV9pUXFJaGpSU1lCTjNDaDhBYmJJSzd3eG9WeGQ3N2JoWnlvTF9PN2tScDBON0sydWVObnd3aktqSWxCYkdKVExnc2xxTWp2eWVJMDVicFpoOTM4Ri1wZE5nX3Nzc2tVQWIzMlpJODh2YllIUGp3YUVySTNXTlNsRmdyOEd5dGVycFQ2UVhqTkN3eXE2eWVVXzJ3TlHSAdIBQVVfeXFMTkZtZkxFM19SUW4zdDBWZXY1b3VZUy1QWFBTdm94d293RXhVY011R05hVFFVWHZrVWthSkFwMWlwZGNPeTI3NzF6Z1JVU3ZVQkNHY3VvaGNYWmkyT3JlTFZBdWpVS0VXNGp0RlN3M1RTa0puakVTZkFUVTBMN2RxYXdkU2lNZWdHby1xSGxlM2RPMDlHcUJhT0FYSVNYbFdwYUFyejRwRURFR2FGd1plMTh3NXpZRjNlUzZxaEtlZzA4bVJnbmNkSzdJdjdfcWJRZ0ln?oc=5",
+      "publisher": "South China Morning Post",
+      "feedId": "hk-editors-picks",
+      "lang": "en",
+      "publishedAt": "2026-12-08T10:15:07.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "香港必吃街頭美食- 米芝蓮指南",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTNldzWHFmLWhFTTAyem9lanN2ZTV3Z201eFBER1lQWllLaVo0Q2pUUDFkeVNYUmw5Z3dzcFJDUGlqcWZjaElqdGp1TnlOdF9SNHgtTVIyMzdnN2QzLVVBcThVY1dVVU5ZckpRTWZXWkwyMHJDVF9wd0JB?oc=5",
+      "publisher": "MICHELIN Guide",
+      "feedId": "gnews-hk-hot",
+      "lang": "zh",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "香港必食飲茶與點心推介 - 米芝蓮指南",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51SjB3Z25RMUlvbVpJWlpGT0FmRzc3ejdCclNuRWpKdnJPZEJLV0RmcE5pOVEyM2VfaWV4S0U4STRkbF92NlpWTkVkR19BdVFaanNTZ0FvZTR1ODhGYkNtZ09BNlh0TmpnUnVwZnI5dVdvdlptWDdKemdRbjNhcWc?oc=5",
+      "publisher": "MICHELIN Guide",
+      "feedId": "gnews-hk-hot",
+      "lang": "zh",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "排隊人氣",
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "香港扒房推介 2026：9 間必食高級牛扒餐廳指南",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRHBnVEt4YWkwSUxjTTR2WFBzaWZRMVBVX1VYRmdhMUluTHc4NmUzVktzOG9QLXhrTVF1RDVwQ1gxZ1pjZTlvLWJCUmU4X3IzWHFlYVRaYlRxSFU1LVFYc09FVEN3VkplTjJaVzNQcjNSM1ppZENPVEY4ekVBYUxCMXJzT2NOZ0ZIeFhucG00a1FpZw?oc=5",
+      "publisher": "GQ Hong Kong",
+      "feedId": "gnews-hk-hot",
+      "lang": "zh",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "排隊人氣"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "香港週末 Brunch 推介：Amigo 半世紀首個早午餐/Tiffany & Co. Blue Box Café 超打卡 Brunch",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOU4tOXlEWkJOZUk3T0xHR1JYMm5zdVFqNzBvLU1zZEN3Sy1RbGtGS0dWX0JqMzI3aWFEb3BPcFVxX2lMZlRrcEl4eElDLXRLcXJuX3VHR0VXQlZPS0gwNDVFVmdtYUFGclpjMzdVdlJmX0EzdHBfX2lfSkpRT0xoNXI4ODdXX2VqTXRsLU5LNUFNeW1lMnlfSVdkbTNmdEFtN1dBSzdZejJNdw?oc=5",
+      "publisher": "Time Out Hong Kong",
+      "feedId": "gnews-hk-hot",
+      "lang": "zh",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "優惠・放題"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "日本過江龍「吞拿魚大王」攻港設首店",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxORl9BaWR4SUhLa1c0T0JlN2ZxYndtaG93MndvVnVPZjdqQnl3bE9USjV3YVMxV1J3SzZVUGdMZ0pwazUteTNwQXhVdGJBeHlEWEZvRG11UzNqWWo3UzgtTndZaDRSM3FHNUxERlRLZjVQZXhzQ3ZaZTZnMGhWNUtRUlZBV0dKRkFUbkk1T3NScGl0MTgyU0praUhsR0U1cEgtWGlzZmM5eGctbzlTWkx4a0p4QlNrT0FKZU9ONC1JVGM1QjR5OTNmSXRtendWSFNONi10aDRMZkUzMUxwSjJqZTd2Y3B2NFlHUG5QcjMyOUcyYUJZSjJmbTdOZ0wySU1kOFNWVDlZN0NSRXRBU0RmQ2J3?oc=5",
+      "publisher": "星島頭條",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "The rise of Chinese wines and Hong Kong’s first bar to serve them exclusively",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbVdlVHlITlc1YWlXSE1TeWp4akFGQVhvRU5USE9zT0NkTVV4RWJzb2kxNi1Kd1dYSV9OaldBTTZkXzBzUTJjNDhXWVV5TmFqSFlnelpndk9IVGdQTjlfR2RVb2ExSXdhbWVwX0xNWXdFSUppdnRULWhjOWZIb2FXVDFSQ25YcF9fc0U4V3RuMEtOOUFvMXBoMjhSRWRqMmNTakV3azVHUmxIZVBkeC1ueU1xMmV3WFBmbnNGOHhoS3JSUjV4YjhJTtIByAFBVV95cUxNM0k0VnY0czhXLVh5ZllWc2xWSzBDMzNNeUtMTXgtQ0l2dG1fckEwUDJ3TFN2bGtDX0VhU2dFMDJPN3FnWmxYSW8wNjlmR3dfWUVWam9qVXF0WWFwOVhkR2J5Z1gteGMxd0g4VVlaQWJzMjdZM0RPb3ZHUVZaN0RwUXR4OTd5WnI3TUFrMzkzczdRWGRKYl9iX2EtZjZENm4tdTg3dDRqbDh3OEY5N1hiR1hybWZJRm45RjhaQ2FYZW1CSXpMazBLaA?oc=5",
+      "publisher": "South China Morning Post",
+      "feedId": "hk-editors-picks",
+      "lang": "en",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Hong Kong’s ‘best Mexican’, ‘unbeatable’ omakase: chef’s restaurant picks",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWVXVTRvOGdTVU9UdTFXSFdYdElEbVdqOXBXbHlodHlhYnhydk1iWmFvV29vRFdkWjlvRnNvdi1DcDJqa1V0WmhuZW1DeWl6R2haWGk1dDNxXy0tcXVLYzJ0LUJ5NElueTR2aDVVbGRfOWY5UlhhSEtMMFg0M0swdXRWX1kwNnFGR2VSbktpb2hHQ3Y5bVZrTjd2Q3ZOYko3SVlURzlvazNlOUVvQldtRjFwaXFuVXlaV19SVzY2RUtMRVlWdW1qSXdhYS00QdIBzgFBVV95cUxNc2hObGVsSkN6YmI5TzNzYl96VFJTd2FRT2tEUWJoRHVGQ0tfR1I5c3JMdXlSdExuWmxpc1g4NG1aS2FFY0FtZEVUTzk5WjZ2VnZ4bHBKRjVOZ3ZrQndrQy1tRWt3UTVKQU54WERMWjFSb3pnUXJ1U2hhYXg0UTlLZDJHaVdOeC1YSGhVUml5bzg3aGxPWHdBQl9DQmNla092NUxlTC12T3ktOF9jLTJCVTFRS0ludnFiYlNCX0UzbDhMTmZranJsTXRveGMwQQ?oc=5",
+      "publisher": "South China Morning Post",
+      "feedId": "hk-editors-picks",
+      "lang": "en",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "New Restaurants In Hong Kong To Try In December",
+      "link": "https://www.sassyhongkong.com/eat-drink-best-new-restaurants-hong-kong/",
+      "publisher": "Sassy Hong Kong",
+      "feedId": "sassy-hk",
+      "lang": "en",
+      "publishedAt": "2026-12-01T22:00:19.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "話題新店",
+        "排隊人氣"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "結業潮｜韓國過江龍敗走將軍澳！PURADAK將軍澳首店突結業 品牌在港僅餘1店|香港經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNOWpTSU1BcUJVSVNwSzdfbFVJakpzTWFDTHAyaFVUSFZHUEI3MkNTNDhjb3FWRVBocWhHQkdZZFctcVhWNjFEa1h6aW1jZXFFNWh6M1J4Ml9uWmJhQWpMLS1PSzR1WlNWZUdLQlpzNUlkR1ZKcUFlblJkeGd5bkcwbnlHdkhMUTllRXd3NWpXOEI0dWxuT3JISW1LMWV4NzlpLWp2enh4ZmVhalY1NFFYd2VxcXhiV1dXMjNDSHN4eGl4N3JFdFN5ZEVkLXZfSjVTVDRISC1UYkgyMjZLZXJsY2hXbTlNQmFXSEJqbUs0SC1lMi1hLV9KOTVkVjBxSkRGM2lDakV3M3JGLWo5V3ZhVVhTWFpLWlk1dGpmRjJZMEQ5dFVSanVwakFSWlhKZXlnWllEVkk0dHBPa2lEd3JoV1NOdERNVVRnaFRqd3NPSV83a2tJWUF5djJvUldfbVJjcU5ZU1pMMl9yV3NkcXpydFJ3b05Rei1jTmZnV3psT2h2T2VTVzNNcVZfRjlNZzEtcldmOWhIb1U3NVRHend0SzJMT2VCQ1ZXeUNyT2lNdkZwVDEyTFVTUTVoLWJpT0JpNklZ?oc=5",
+      "publisher": "地產站",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "Dining news: Fuchsia Dunlop returns to Hong Kong for a Grand Majestic Sichuan collaboration, Little Napoli hosts pizza rave, and more",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KTFNxZl9lNUtVMVVfVlJCZ3RmMEcxOU8tVjlUd1A0a2hBLVJhV1FXSXhxOHJmekNXUFd0N2pGOHBhMFJib0o1UWxkMTR5QlUzREh6aDN2cFZlQTNRU0h0Y0l0NHF2UDZZdkhfOUNLY3RTaWxwUUE?oc=5",
+      "publisher": "Tatler Asia",
+      "feedId": "hk-editors-picks",
+      "lang": "en",
+      "publishedAt": "2026-11-27T12:47:36.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "What We Really Thought About Bar Camillo At Rosewood Hong Kong",
+      "link": "https://www.sassyhongkong.com/inside-bar-camillo-rosewood-hong-kong-interview-lorenzo-antinori-eat-drink/",
+      "publisher": "Sassy Hong Kong",
+      "feedId": "sassy-hk",
+      "lang": "en",
+      "publishedAt": "2026-11-25T22:00:57.000Z",
+      "districts": [
+        "尖沙咀"
+      ],
+      "topics": [
+        "過江龍",
+        "話題新店",
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Hot New Menus & Dining Deals In December 2026",
+      "link": "https://www.sassyhongkong.com/eat-drink-new-menus-dining-deals-hong-kong/",
+      "publisher": "Sassy Hong Kong",
+      "feedId": "sassy-hk",
+      "lang": "en",
+      "publishedAt": "2026-11-25T22:00:35.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "話題新店",
+        "排隊人氣"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "The Best Cake Shops In Hong Kong For Birthday Cakes, Christmas Cakes & Panettone",
+      "link": "https://www.sassyhongkong.com/eat-cake-stores-birthday-bakeries-party-celebration/",
+      "publisher": "Sassy Hong Kong",
+      "feedId": "sassy-hk",
+      "lang": "en",
+      "publishedAt": "2026-11-24T22:00:06.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "New Bars & Drink Menus In Hong Kong This December",
+      "link": "https://www.sassyhongkong.com/eat-drink-best-new-bars-happy-hour-hong-kong/",
+      "publisher": "Sassy Hong Kong",
+      "feedId": "sassy-hk",
+      "lang": "en",
+      "publishedAt": "2026-11-22T22:00:27.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "話題新店",
+        "排隊人氣"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "亞博辦人才嘉年華逾140企參展人才辦全面多元服務助過江龍盡快適應- 香港",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZbnFtblBBeEZSUjVIb09YNWZLejgycDRBS245MFA3MjNUVDRNc3dEc0RBYnRpMVBUcTdlX2I4OXJWSFlwQnFrLWFyWHZGdG5tWFhTa2hyN3NfdWxGWkQ4X0xvM1pMcEhzM0EtdUdTd2ZucHBoalc4?oc=5",
+      "publisher": "香港文匯報",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-11-22T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "China’s Popular Dining Bar Chain Starts Global Conquest in Hong Kong",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdlpkLWlZbDk5VlJtTGNxQ3Q4bW8wWGRVZ1A0YWJQMXFHQlZIUy1rS2VMMUVOVXNBcUIxN2E1dEluSEVIbjFvZjVWQ1RhYUktMTU3WVJfelZ0MG1mcTRhck5EbGU3SkxITlFBY1dQZDBySE9lbjdMWUpUNmNwN1JhYjAxTFF6Nl9wZEZfbUU3Z0QxZTR6NDlaM21fU0s0bkpLMFhlZUtscmFIRnFkdm5OX3REZllkbkdCQzRudDNuODFjR2JS?oc=5",
+      "publisher": "Bloomberg.com",
+      "feedId": "gnews-hk-en",
+      "lang": "en",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "排隊人氣",
+        "甜品・酒吧"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "2026 年十一月 7 家新入選香港澳門米芝蓮指南的餐廳",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeWRCRVpBakJZa2lzRnBqZndSSk9RSkdkVk9vamt3N3NHN3F1cnhYTV9SOUlzRU8tNHpjZTR4VWhIZVdzSE9wQWhzTktXR0xUb1ZjSF9pbWRHZHduTmpvV3BRVnR3Y2k3WlllOXJxeXJocTYyMHlQVGNISUt2OGVhaHAwLVhWcktHSUdNeVpQOEZicS1vbHc?oc=5",
+      "publisher": "MICHELIN Guide",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "香港新餐廳NOOK@The Peak開幕，Anti-Antics以香港街景重塑港式文化餐飲空間",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNaDdMUW10QVdjV3ozdnRPT05yVTZiMFRISDB2VWlybER2XzBMaUZrLWpsM29hMnFwNlFXbm1BQWRGVTFiV1FDaVJiNEw2TWxuY3NxOUNZcWJQT2gtRUtnSndsSmhpZEJlRGtFcmtURENOQWpqMGs2bFhiTmN5eTc1N2w3RGZVQnJoV3JGbmpxNHo3NDBXMmRjUTdfQkZXSGIwSUxpU2g4RVd3dmwwWGNyaEhaZnRFZ0g0My1fS1FhQ19BcHp1TGtFX0pnNHVsTXFMNllIOHM2QzFsX1ZUTnBtamZpVVBlaEljUTlRcVk1OFJDLW41Zmk0bjVWbWFMZG1mNUFzNlVpQUFFWHRtT0NDc1VWVVpEaXA4NVBhUFJxRVpLbUo4NkxqaGtydmtqdXhCS2VSZUs5eDJtd29HQTMzX2laLTU5QlZzdzBUNTdUNFpHWkhGRlozNHlNZzNIUHlRRFVVRmhPLWlHZm5sQzBfZTUxUDBacnM?oc=5",
+      "publisher": "Yahoo",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "話題新店"
+      ],
+      "snippet": ""
+    }
+  ]
+}
