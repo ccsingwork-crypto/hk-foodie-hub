@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-12-16T23:56:45.225Z",
+  "updatedAtUtc": "2026-12-16T23:56:56.588Z",
   "updatedAtHkt": "2026-12-17 07:56 HKT",
   "runDateHkt": "2026-12-17",
   "hktDateLabel": "2026年12月17日 星期四",
   "stats": {
     "totalRestaurants": 22,
     "totalArticles": 48,
-    "sourcesHealthy": 6,
+    "sourcesHealthy": 5,
     "sourcesTotal": 6,
     "topicCounts": {
-      "米芝蓮・獎項": 9,
-      "甜品・酒吧": 14,
-      "排隊人氣": 10,
-      "話題新店": 12,
-      "過江龍": 17,
-      "飲食情報": 9,
+      "米芝蓮・獎項": 12,
+      "甜品・酒吧": 12,
+      "排隊人氣": 8,
+      "話題新店": 9,
+      "過江龍": 13,
+      "飲食情報": 10,
       "優惠・放題": 2
     }
   },
@@ -44,9 +44,9 @@
     {
       "id": "sassy-hk",
       "name": "Sassy Hong Kong",
-      "ok": true,
-      "count": 6,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403"
     },
     {
       "id": "foodie-hk",
@@ -155,9 +155,16 @@
       "recentMentions": []
     },
     "ganso-hakata-yatai": {
-      "score": 93,
-      "mentionsCount": 0,
-      "recentMentions": []
+      "score": 96,
+      "mentionsCount": 1,
+      "recentMentions": [
+        {
+          "title": "【香港新餐廳2026】特色新餐廳推介！福岡人氣烏冬名店/俄羅斯茶餐廳/日式割烹料理（持續更新）",
+          "publisher": "jessicahk.com",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4U2NiVHlEa3NXX2lkeGdMdDVRNXc2dVQtMl85OE9sU1RHZkJ0X1o3WG9UWDlPOXVyQkxWTHcwY19QMWZpM1pMQ1V4S1NDOFk3bHdaWXFnZ1VpR285d2RhS1ViMmthQWhsU0xvNE1ZbFVOVXZaaFhtelVYVQ?oc=5",
+          "publishedAt": "2026-03-12T15:16:48.000Z"
+        }
+      ]
     },
     "coucou-hotpot-cwb": {
       "score": 92,
@@ -178,7 +185,7 @@
     },
     "thongsmith-wanchai": {
       "score": 98,
-      "mentionsCount": 8,
+      "mentionsCount": 9,
       "recentMentions": [
         {
           "title": "韓國過江龍| 人氣年糕鍋「青年大邦」登港一週年！必試全新「咖哩三兄弟」35cm超長年糕鍋＋香港限定黃金蟹粉釜飯",
@@ -231,16 +238,9 @@
       "recentMentions": []
     },
     "bayfare-social": {
-      "score": 93,
-      "mentionsCount": 1,
-      "recentMentions": [
-        {
-          "title": "What We Really Thought About Bar Camillo At Rosewood Hong Kong",
-          "publisher": "Sassy Hong Kong",
-          "link": "https://www.sassyhongkong.com/inside-bar-camillo-rosewood-hong-kong-interview-lorenzo-antinori-eat-drink/",
-          "publishedAt": "2026-11-25T22:00:57.000Z"
-        }
-      ]
+      "score": 90,
+      "mentionsCount": 0,
+      "recentMentions": []
     },
     "soi-29-tst": {
       "score": 92,
@@ -649,23 +649,6 @@
       "snippet": ""
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "The Best Afternoon Tea Sets In Hong Kong This Winter 2026",
-      "link": "https://www.sassyhongkong.com/sassys-guide-afternoon-teas-hong-kong-eatdrink/",
-      "publisher": "Sassy Hong Kong",
-      "feedId": "sassy-hk",
-      "lang": "en",
-      "publishedAt": "2026-12-10T22:00:16.000Z",
-      "districts": [
-        "全港"
-      ],
-      "topics": [
-        "過江龍",
-        "甜品・酒吧"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "aHR0cHM6Ly9uZXdz",
       "title": "2026香港新餐廳推介：每月更新推介餐廳及酒吧名單",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlc3a2k2aDdFOVFfS3ItUnoyX2lKcm1RTEdQa1FleDFMVlI1Wm43WF9zNXhTNWM5SEMwd3pWakxTQXJvbUNQdTNwcXlVTXhmbFBSRHBHQjdWalZJVzZDd1BYbENZWTdCR3ViSUcyQzByUjlhSW9pUjZlT201N1dDTkxTTUg3NzU4Ny01aTZ0Z1pQU3hmTVVTQmgzZzhJNmZYak1Ib25TQlpYcmRYVWc?oc=5",
@@ -864,40 +847,6 @@
       "snippet": ""
     },
     {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "New Restaurants In Hong Kong To Try In December",
-      "link": "https://www.sassyhongkong.com/eat-drink-best-new-restaurants-hong-kong/",
-      "publisher": "Sassy Hong Kong",
-      "feedId": "sassy-hk",
-      "lang": "en",
-      "publishedAt": "2026-12-01T22:00:19.000Z",
-      "districts": [
-        "全港"
-      ],
-      "topics": [
-        "過江龍",
-        "話題新店",
-        "排隊人氣"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "aHR0cHM6Ly9uZXdz",
-      "title": "過江龍 網路熱度排行榜｜美食｜網路熱度｜第1頁",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Vd1hjX2ZCdExuRGx1ZEpOMUpqR3lWX0dqM1pYN1JVTVdDWVRUZzlYckZETDIxM09FVnZhVUc1VTgxM3l0LTBLSDhaQjc?oc=5",
-      "publisher": "dailyview.hk",
-      "feedId": "gnews-hk-new",
-      "lang": "zh",
-      "publishedAt": "2026-11-29T08:00:00.000Z",
-      "districts": [
-        "全港"
-      ],
-      "topics": [
-        "過江龍"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "aHR0cHM6Ly9uZXdz",
       "title": "Dining news: Fuchsia Dunlop returns to Hong Kong for a Grand Majestic Sichuan collaboration, Little Napoli hosts pizza rave, and more",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KTFNxZl9lNUtVMVVfVlJCZ3RmMEcxOU8tVjlUd1A0a2hBLVJhV1FXSXhxOHJmekNXUFd0N2pGOHBhMFJib0o1UWxkMTR5QlUzREh6aDN2cFZlQTNRU0h0Y0l0NHF2UDZZdkhfOUNLY3RTaWxwUUE?oc=5",
@@ -910,77 +859,6 @@
       ],
       "topics": [
         "飲食情報"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "What We Really Thought About Bar Camillo At Rosewood Hong Kong",
-      "link": "https://www.sassyhongkong.com/inside-bar-camillo-rosewood-hong-kong-interview-lorenzo-antinori-eat-drink/",
-      "publisher": "Sassy Hong Kong",
-      "feedId": "sassy-hk",
-      "lang": "en",
-      "publishedAt": "2026-11-25T22:00:57.000Z",
-      "districts": [
-        "尖沙咀"
-      ],
-      "topics": [
-        "過江龍",
-        "話題新店",
-        "米芝蓮・獎項"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Hot New Menus & Dining Deals In December 2026",
-      "link": "https://www.sassyhongkong.com/eat-drink-new-menus-dining-deals-hong-kong/",
-      "publisher": "Sassy Hong Kong",
-      "feedId": "sassy-hk",
-      "lang": "en",
-      "publishedAt": "2026-11-25T22:00:35.000Z",
-      "districts": [
-        "全港"
-      ],
-      "topics": [
-        "過江龍",
-        "話題新店",
-        "排隊人氣"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "The Best Cake Shops In Hong Kong For Birthday Cakes, Christmas Cakes & Panettone",
-      "link": "https://www.sassyhongkong.com/eat-cake-stores-birthday-bakeries-party-celebration/",
-      "publisher": "Sassy Hong Kong",
-      "feedId": "sassy-hk",
-      "lang": "en",
-      "publishedAt": "2026-11-24T22:00:06.000Z",
-      "districts": [
-        "全港"
-      ],
-      "topics": [
-        "過江龍",
-        "甜品・酒吧"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "New Bars & Drink Menus In Hong Kong This December",
-      "link": "https://www.sassyhongkong.com/eat-drink-best-new-bars-happy-hour-hong-kong/",
-      "publisher": "Sassy Hong Kong",
-      "feedId": "sassy-hk",
-      "lang": "en",
-      "publishedAt": "2026-11-22T22:00:27.000Z",
-      "districts": [
-        "全港"
-      ],
-      "topics": [
-        "過江龍",
-        "話題新店",
-        "排隊人氣"
       ],
       "snippet": ""
     },
@@ -1062,6 +940,121 @@
       ],
       "topics": [
         "過江龍"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "The best restaurants in Hong Kong",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3MWwtdG5WekRhSG9DdTVvb3pfOHZqTElUbnZrOENWb19OdWg2REVHQ3BybU9maGoyUm9IeEtxdy1wVnRObkU3bkVOVkF6VlVEZG01N2lzVUNVeHJkbU1Xbzc3d0pGcUdZSWpNdV9uZXZtS1E?oc=5",
+      "publisher": "CN Traveller",
+      "feedId": "gnews-hk-en",
+      "lang": "en",
+      "publishedAt": "2026-10-13T07:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "飲食情報"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "旺角美食29大推介｜日本過江龍/米芝蓮小食/平價午餐/炭火燒鰻魚",
+      "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQbjRZVU5nX195SnBUczBuRExjUkRfTlBwWm1POXVOdHdPcWNONk9UeF9yYlFzc0pYcUY1WXFva1BUTmxqcG1xcmlteHphX0hPcXhJNW5PQ252S1dPNGRPQXpicENPNXZvbHBZalRYcmQtaGVjTUliSTdBckRFS1gtV0FETkw5REJjNG9rcEE4QTZPRmZkUDNZQnZFT3F4M1RFbUx6WkFWakZsUG0ySGxoWjdOTkp0VFlWbENLTHl5SWlNS2JfTkdyeGRJbFhSWjJ5aWxuVGhaM0d6V3RRRzZncUc1V0t0SVFOTEQ1SVdHZW16TDQ0UF82UmotbkxBRGhzcFgwX1Rqakt2WHVod1BRa1BZZXRXR3ZPOVE3QUZId3Y0ZklLczdnTFoyNTJ1VlpZbGk5bVhEZ3JPS0N2YTcxY0lZVUx1VnlfSGJsR0lJa2xLSFVpYXlwWm1pQVZGOEpWaDFDQnBUT3pUZ3dfLTBtNVlfcXlZdVdxcFpvUGN6T1RUeUIxZU1XdmFWRmFLU0NKSk0taXpFd2ZNOEg1dE1FcDV0Uk9NUXVvLWc?oc=5",
+      "publisher": "香港01",
+      "feedId": "gnews-hk-hot",
+      "lang": "zh",
+      "publishedAt": "2026-10-04T07:00:00.000Z",
+      "districts": [
+        "旺角"
+      ],
+      "topics": [
+        "過江龍",
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "All the Key Hotels in Hong Kong: The Full 2026 Selection",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS1A1c0xXWWdZS3VDcjdFM0h1b1hwQ2FweDdwWHRkcVhoVDRpcWJLenNMTS05UUh0Q3pudmJIeTBZN3N6QkN5SnltR202RWswQzhiSW5zVnJIT1RwU1k0Qk16YjVRZjBUdXlmcGxKekt3aldWTnlVVnBMdHRQT2x6eklMSnhTWVh6OFFBSE9IRlBPcENRc2c?oc=5",
+      "publisher": "MICHELIN Guide",
+      "feedId": "gnews-hk-en",
+      "lang": "en",
+      "publishedAt": "2026-09-18T07:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "01觀點｜內地餐飲「過江龍」 卷出香港新文化？",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPdE1mSVV5Q2NMeWFUZHBWbE1BTDY0bUd2VFhuNHNKOHlaTkRoYWhhMVNsSFN4WEVtcDR3X0NxZy1NUmp0QmdpTkM0X012dTI1Z0UwMTdfOU5vN2JUSEVWa0cxeTRSNWFjZC0zVW9OSTJwUmwtcU8yd2NJRWlMSDllWjV4emNWWVlrdFlUMzgxVXVyX0pLaDF0YVJTN1BHcEdsT1NvaFg1b0pQUVNqc1hobnJ1RUt0VHd0TEZYQWZsQ0k5MGxmWUdEMU1VNmdFQWFyYzljT1VCZW5ubDdBell3M2U5WFVFYkNpSHJTalFnNEtaTTVMXzlnRlJ4SklfWUVMZGo1WVhHMkVpOEtvUHJHcjR5d09YYk5lRXdvQjZDbG00Z2I3UkdB?oc=5",
+      "publisher": "香港01",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-09-06T07:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "米芝蓮2026｜香港澳門摘星餐廳出爐 一星、二星、三星名單＋地址",
+      "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNaE9wQ3otTmY4N2ZPdzViYlk1VEpMdjBGR3BsU2dHbDVPSGh4QWl1MjFDczM0akhCSndnNkFDMDJveFVaZVB2dFhwVF9JN3Z1YWNOZVdvcmtNQ0dXd2pyRWNyOEZjZ0xTVjFlMHlDWnJIQ0dYVmJ5T29WbTJxZGNORThRU3dsWU1PQm5QSktIUndhbHpLc0ppd0J5NWtuUHdsSnpSbS1HSHBoTmV6OTNEQUlnRzM5T3haaFlGS19LVXp4X2Y3MHJsRjQ1dU1FRkVTYjNmSWZoZEgzelBfSUhfUEN4QlVkb1lTQ2NlenhhZ0pTMlZlSUxVb1dpc3hEbTdqREFTMWFZVmN6Smh2Vjh0d0duNkxNa0FBcGJTTTNhYS0zQ2lmOUQ1eG9tT2NlTjA2endHV2pIc1YyTkRoT2lTdk1NcE5MVTVqTW5YWTJQZ1ZsWUlOa0hSWFhqcTYzRG5LdS1ZUEVnWFJIVDJQQUJVaUlTT2t0NjlrN0lwM0RoM3hiX1RlbFEwUjNB?oc=5",
+      "publisher": "香港01",
+      "feedId": "gnews-hk-hot",
+      "lang": "zh",
+      "publishedAt": "2026-03-23T07:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "2026 米芝蓮名單出爐：77 間香港必吃餐廳全攻略，這幾間新上榜黑馬快預約！",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HTHBDMHgzWFE3SHhSdklyaFhjeGxBejMtTHYyVnhuNmJacWNfM21CaDU4V082N1pDamxxSGt2WDZaY3c0WDU3TmdycmVPUTZ3eFVIelNEQml5VFJSTzRtQ2JDaTN2eGN0Wlk4WWdOTlY2dzhQ?oc=5",
+      "publisher": "Popbee",
+      "feedId": "gnews-hk-hot",
+      "lang": "zh",
+      "publishedAt": "2026-03-20T07:00:00.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "米芝蓮・獎項"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "aHR0cHM6Ly9uZXdz",
+      "title": "【香港新餐廳2026】特色新餐廳推介！福岡人氣烏冬名店/俄羅斯茶餐廳/日式割烹料理（持續更新）",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4U2NiVHlEa3NXX2lkeGdMdDVRNXc2dVQtMl85OE9sU1RHZkJ0X1o3WG9UWDlPOXVyQkxWTHcwY19QMWZpM1pMQ1V4S1NDOFk3bHdaWXFnZ1VpR285d2RhS1ViMmthQWhsU0xvNE1ZbFVOVXZaaFhtelVYVQ?oc=5",
+      "publisher": "jessicahk.com",
+      "feedId": "gnews-hk-new",
+      "lang": "zh",
+      "publishedAt": "2026-03-12T15:16:48.000Z",
+      "districts": [
+        "全港"
+      ],
+      "topics": [
+        "過江龍",
+        "話題新店",
+        "排隊人氣"
       ],
       "snippet": ""
     }
