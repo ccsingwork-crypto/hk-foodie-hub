@@ -2,7 +2,7 @@
 
 🌐 **即時網站（GitHub Pages）**：https://ccsingwork-crypto.github.io/hk-foodie-hub/
 
-一個專為香港人打造、**每日香港時間 08:00 自動更新**嘅人氣餐廳篩選、訂座準備、搶位倒數同港鐵覓食路線控制台。
+一個專為香港人打造、**按通知／手動觸發即時更新**嘅人氣餐廳篩選、訂座準備、搶位倒數同港鐵覓食路線控制台。
 
 ---
 
@@ -21,9 +21,9 @@
 3. **🗺️ 港鐵半日／一日覓食路線策劃**
    - 內置 3 條精選香港覓食路線 Preset（中上環話題新店、銅鑼灣日本過江龍、尖沙咀維港約會＋宵夜），亦可由搵食榜自組站點、排序、估算人均總預算，一鍵複製行程傳畀朋友。
 
-4. **📰 每日自動更新・香港飲食速報**
-   - 透過 GitHub Actions（[`.github/workflows/daily-update-deploy.yml`](.github/workflows/daily-update-deploy.yml)）每日 **08:00 HKT (00:00 UTC)** 自動執行零依賴 Node.js 腳本 [`scripts/update_daily_feed.mjs`](scripts/update_daily_feed.mjs)。
-   - 自動抓取 6 大香港及國際飲食情報源（Google News HK 新餐廳／過江龍／人氣訂位、Sassy HK、Foodie HK、Time Out／Tatler／SCMP Dining），去重、標註香港地區與主題，並計算今日媒體熱議指數，自動 commit 更新 [`data/daily_feed.json`](data/daily_feed.json) 及重新部署 GitHub Pages。
+4. **📰 按需同步・香港飲食速報**
+   - 已關閉每日定時排程（Cron），改為**按用戶通知或於 GitHub Actions 手動執行**（[`.github/workflows/daily-update-deploy.yml`](.github/workflows/daily-update-deploy.yml) `workflow_dispatch`）。
+   - 觸發時會執行零依賴 Node.js 腳本 [`scripts/update_daily_feed.mjs`](scripts/update_daily_feed.mjs)，自動抓取 6 大香港及國際飲食情報源（Google News HK 新餐廳／過江龍／人氣訂位、Sassy HK、Foodie HK、Time Out／Tatler／SCMP Dining），去重、標註香港地區與主題，並更新 [`data/daily_feed.json`](data/daily_feed.json) 及重新部署 GitHub Pages。
 
 ---
 
@@ -31,10 +31,10 @@
 
 ```text
 hk-foodie-hub/
-├── .github/workflows/daily-update-deploy.yml  # 每日 08:00 HKT 自動更新＋GitHub Pages 部署
+├── .github/workflows/daily-update-deploy.yml  # 手動／通知觸發更新＋GitHub Pages 部署
 ├── data/
 │   ├── restaurants.json                       # 精選香港人氣餐廳資料庫（可自由新增）
-│   └── daily_feed.json                        # 每日自動生成嘅最新飲食速報與熱度指數
+│   └── daily_feed.json                        # 最新飲食速報與熱度指數（按需更新）
 ├── scripts/
 │   └── update_daily_feed.mjs                  # 零依賴 Node.js 22 RSS 抓取與計算腳本
 ├── index.html                                 # 主介面（支援深淺色主題）
@@ -52,4 +52,4 @@ npm run update
 npm run serve
 ```
 
-如想加入自己心水嘅香港餐廳，只需編輯 [`data/restaurants.json`](data/restaurants.json) 並推送到 `main`，GitHub Actions 就會自動重新計算數據並部署到 GitHub Pages。
+如想更新最新飲食速報，只需通知觸發或在 GitHub Actions 頁面按 **Run workflow**；推送程式碼到 `main` 時亦會自動重新部署 GitHub Pages。

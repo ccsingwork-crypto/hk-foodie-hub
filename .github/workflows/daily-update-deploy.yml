@@ -1,13 +1,15 @@
-name: Daily HK Foodie Update & Deploy Pages
+name: HK Foodie Hub On-Demand Update & Deploy Pages
 
 on:
-  schedule:
-    # Runs every day at 00:00 UTC (08:00 HKT)
-    - cron: '0 0 * * *'
+  workflow_dispatch:
+    inputs:
+      refresh_feed:
+        description: '抓取最新香港飲食情報並更新 daily_feed.json'
+        type: boolean
+        default: true
   push:
     branches:
       - main
-  workflow_dispatch:
 
 permissions:
   contents: write
@@ -20,7 +22,7 @@ concurrency:
 
 jobs:
   update-and-build:
-    name: Update Daily HK Dining Feed & Build Site
+    name: Update Feed (On-Demand) & Build Site
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -29,21 +31,24 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Node.js 22
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh_feed != false
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: Fetch latest HK dining RSS feeds & update daily_feed.json
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh_feed != false
         run: node scripts/update_daily_feed.mjs
 
       - name: Commit updated daily_feed.json if changed
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh_feed != false
         run: |
           if ! git diff --quiet data/daily_feed.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/daily_feed.json
             HKT_DATE=$(TZ="Asia/Hong_Kong" date "+%Y-%m-%d %H:%M HKT")
-            git commit -m "chore(feed): daily auto-update HK dining feed (${HKT_DATE})"
+            git commit -m "chore(feed): on-demand HK dining feed update (${HKT_DATE})"
             git push origin HEAD:main
           else
             echo "No changes to data/daily_feed.json"

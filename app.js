@@ -184,7 +184,7 @@ function renderHeaderMeta() {
     $('#hero-date-label').textContent = `香港搵食日報 · ${feed.hktDateLabel}`;
     $('#hero-buzz-count').textContent = feed.liveBuzz?.length ?? 0;
     $('#spotlight-date-tag').textContent = `每日輪換 · ${feed.runDateHkt}`;
-    $('#footer-sync-meta').textContent = `上次自動同步：${feed.updatedAtHkt}`;
+    $('#footer-sync-meta').textContent = `上次同步：${feed.updatedAtHkt}`;
   }
 }
 

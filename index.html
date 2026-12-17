@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HK Foodie Hub｜香港人氣搵食＆Book位控制台（每日自動更新）</title>
+  <title>HK Foodie Hub｜香港人氣搵食＆Book位控制台</title>
   <meta
     name="description"
-    content="每日自動更新嘅香港人氣餐廳、日本過江龍、話題新店、排隊名店攻略、一鍵訂座連結、WhatsApp訂位訊息產生器及港鐵覓食路線控制台。"
+    content="香港人氣餐廳、日本過江龍、話題新店、排隊名店攻略、一鍵訂座連結、WhatsApp訂位訊息產生器及港鐵覓食路線控制台（按通知即時同步更新）。"
   />
   <meta property="og:title" content="HK Foodie Hub｜香港人氣搵食＆Book位控制台" />
   <meta
     property="og:description"
-    content="每日 08:00 HKT 自動同步全港飲食速報，整合 inline／SevenRooms／OpenRice 訂位連結、搶位倒數及港鐵搵食路線。"
+    content="按指示同步全港飲食速報，整合 inline／SevenRooms／OpenRice 訂位連結、搶位倒數及港鐵搵食路線。"
   />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,7 +45,7 @@
           <span class="status-label">HKT</span>
           <span class="mono" id="live-hkt-clock">--:--:--</span>
         </div>
-        <div class="status-chip status-sync" id="last-updated-chip" title="每日由 GitHub Actions 自動更新">
+        <div class="status-chip status-sync" id="last-updated-chip" title="按指示透過 GitHub Actions 手動觸發更新">
           <span class="sync-indicator" aria-hidden="true"></span>
           <span id="last-updated-text">同步中...</span>
         </div>
@@ -129,7 +129,7 @@
           <div class="hero-date mono" id="hero-date-label">香港搵食日報 · 載入中...</div>
           <h1>今日香港食咩好？一頁篩勻人氣新店同 Book 位攻略</h1>
           <p class="hero-lead">
-            每日香港時間 <strong>08:00</strong> 由 GitHub Actions 自動抓取全港飲食媒體最新情報，結合實測訂座平台連結、訂金取消提醒同港鐵步行攻略，搵食訂枱唔使再逐間搵。
+            按你通知或於 GitHub Actions 手動觸發時即時同步全港飲食媒體最新情報，結合實測訂座平台連結、訂金取消提醒同港鐵步行攻略，搵食訂枱唔使再逐間搵。
           </p>
           <div class="hero-actions">
             <button type="button" class="btn btn-primary" id="random-pick-btn">
@@ -440,12 +440,12 @@
       </div>
     </section>
 
-    <!-- TAB 4: DAILY AUTO-UPDATED LIVE BUZZ -->
+    <!-- TAB 4: ON-DEMAND LIVE BUZZ -->
     <section id="panel-buzz" class="tab-panel" role="tabpanel" aria-labelledby="tab-buzz" hidden>
       <div class="section-head">
         <div>
-          <h2>每日自動更新・香港飲食速報</h2>
-          <p class="section-sub">由 GitHub Actions 每日 08:00 HKT 自動從 6 大香港及國際美食情報源抓取、去重並自動標註地區與主題</p>
+          <h2>香港飲食速報（按需同步）</h2>
+          <p class="section-sub">已關閉定時排程；收到通知或手動觸發 GitHub Actions 時，即時從 6 大香港及國際美食情報源抓取、去重並標註地區與主題</p>
         </div>
         <a
           href="https://github.com/ccsingwork-crypto/hk-foodie-hub/actions/workflows/daily-update-deploy.yml"
@@ -453,7 +453,7 @@
           rel="noopener noreferrer"
           class="btn btn-secondary btn-sm"
         >
-          查看每日自動更新紀錄 ↗
+          前往 Actions 手動觸發更新 ↗
         </a>
       </div>
 
@@ -511,7 +511,7 @@
         </p>
       </div>
       <div class="footer-links mono">
-        <span id="footer-sync-meta">每日 08:00 HKT 自動更新</span>
+        <span id="footer-sync-meta">按通知／手動觸發更新</span>
         <a href="https://github.com/ccsingwork-crypto/hk-foodie-hub" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
       </div>
     </div>
